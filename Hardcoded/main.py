@@ -86,17 +86,18 @@ LAYERS = [
     ("class",        CLASS_RULES,   CLASS_DEF),
 ]
 
-#inference engine
+#inference engine 
 def deploy_rule(facts,rules,default):
     """this function goes through all the rules and references it against the inputted car's known facts - the moment it finds a matching criteria the rule fires, returning true, if not it goes back to the default values returning false"""
     for number, (condition, conclusion) in enumerate(rules, start=1):
+        #a rule fires only if every attribute in its conditions has an allowed value(aka the conclusion)
         if all(facts.get(attr) in allowed for attr, allowed in condition.items()):
             return conclusion, number
-    return default, None #falls back to default values if none of the conditions are met in teh rules
+    return default, None #falls back to default values if none of the conditions are met in the rules
 
 def classify(car):
     """classifies one car with a dict seperated into six attrb"""
-    facts= {attr: car[attr] for attr in ATTRS}
+    facts= {attr: car[attr] for attr in ATTRS} #start with the existing attributes
     trace= []
     defaults_used = 0
     for fact_name, rules, default in LAYERS: #for all rules form rulebase
@@ -140,6 +141,16 @@ def load_json(path):
 
 #METRICS
 def evaluation(records):
+    """ !scores the rule base on a list of labelled cars
+        !it then returns a dict with six seperate classes
+
+        accuracy, macro_f1       overall measures
+        per_class                precision, recall, f1 and support for each class
+        confusion                counts of (true class, predicted class) pairs
+        layer_default            how often each layer fell to default value
+        skipped                  records ignored
+        predictions, truths      the two aligned lists, used for saving output
+    """
     truths, preds, skipped = [],[],[]
     layer_default = Counter() #hwo often each layer falls back to default values
     for index, record in enumerate(records):
@@ -157,14 +168,15 @@ def evaluation(records):
     if n == 0:
         sys.exit("No valid labelled records to score")
 
+    #only classes that actually happen as a true or predicted label are reported
     labels = [c for c in CLASSES if c in set(truths) | set(preds)]
     confusion = Counter(zip(truths, preds))
     report = {}
 
     for label in labels:
-        tp=confusion[(label,label)]
-        fp=sum(confusion[(t,label)] for t in labels if t != label)
-        fn=sum(confusion[(label,p)] for p in labels if p != label)
+        tp=confusion[(label,label)] #correct label
+        fp=sum(confusion[(t,label)] for t in labels if t != label) #wrong given label
+        fn=sum(confusion[(label,p)] for p in labels if p != label) #missed label
         precision = tp / (tp + fp) if tp + fp else 0.0
         recall = tp / (tp + fn) if tp + fn else 0.0
         f1 = 2 * precision * recall / (precision + recall) if precision + recall else 0.0
@@ -177,13 +189,47 @@ def evaluation(records):
         "per_class": report,
         "labels": labels,
         "confusion": confusion,
-        "layer_defaults": layer_defaults,
+        "layer_defaults": layer_default,
         "skipped": skipped,
         "predictions": preds,
         "truths": truths, 
     }
 
 def rule_stats():
+    """measures size of rule base (essential for comprehensibiltiy measures from the literature review)"""
     rules = [conditions for _, layer_rules, _ in LAYERS for conditions, _ in layer_rules]
+    return {
+        "layers": len(LAYERS), #length of all rule layers
+        "rules": len(rules), #length of each rules
+        "avg_conditions_per_rule": sum(len(c) for c in rules) /  len(rules) #average condition from each rule
+    }
 
+def results(summary):
+    """prints the results taken from evaluation()"""
+    print(f"\nCars scored: {summary['n']}")
+    if summary["skipped"]:
+        print(f"Skipped {len(summary['skipped'])} invalid record(s); first few:")
+        for index, issues in summary["skipped"][:5]:
+            print(f" record {index}: {'; '.join(issues)}")
+    print(f"Accuracy : {summary['accuracy']:.4f}")
+    print(f"Macro-f1 : {summary['macro_f1']:.4f}")
+    print(f"\n{'class':<8}{'precision':>10}{'recall':>9}{'f1':>8}{'support':>9}")
+    for label in summary["labels"]:
+        row = summary["labels"]
+        print((f"{label:<8}{row['precision']:>10.3f}{row['recall']:>9.3f}"
+              f"{row['f1']:>8.3f}{row['support']:>9}"))
+    print(f"\nConfusion matrix (rows = true, columns = predicted)")
+    print(f"{'':>8}" + "".join(f"{p:>8}" for p in summary['labels']))
+    for t in summary["labels"]:
+        print(f"{t:<8}" + "".join(f"{summary['confusion'][(t, p)]:>8}" for p in summary["labels"]))
+    for fact_name, _, in LAYERS:
+        count = summary["layer_default"][fact_name]
+        print(f"{fact_name:<13}{count:>5} ({count / summary['n']:.1%})")
+    print(" Coverage metric = the 'class' row: cars no final-layer rule could classify \n" \
+        " Defaults in the other layers are medium levels")
+    stats = rule_stats()
+    print(f"rule base: {stats['rules']} rules in {stats['layers']} layers,"
+          f"{stats['avg_conditions_per_rule']:.2f} conditions per rule on average")
+
+#command line
 
