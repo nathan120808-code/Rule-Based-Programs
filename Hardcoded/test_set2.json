@@ -1,0 +1,3116 @@
+[
+  {
+    "maint": "low",
+    "doors": "3",
+    "persons": "more",
+    "safety": "med",
+    "class": "acc",
+    "price": "high",
+    "boot": "big"
+  },
+  {
+    "maint": "low",
+    "doors": "5more",
+    "persons": "more",
+    "safety": "low",
+    "class": "unacc",
+    "price": "low",
+    "boot": "big"
+  },
+  {
+    "maint": "high",
+    "doors": "2",
+    "persons": "more",
+    "safety": "med",
+    "class": "acc",
+    "price": "med",
+    "boot": "big"
+  },
+  {
+    "maint": "vhigh",
+    "doors": "2",
+    "persons": "4",
+    "safety": "med",
+    "class": "unacc",
+    "price": "high",
+    "boot": "med"
+  },
+  {
+    "maint": "vhigh",
+    "doors": "2",
+    "persons": "4",
+    "safety": "high",
+    "class": "unacc",
+    "price": "high",
+    "boot": "small"
+  },
+  {
+    "maint": "low",
+    "doors": "3",
+    "persons": "4",
+    "safety": "high",
+    "class": "vgood",
+    "price": "low",
+    "boot": "big"
+  },
+  {
+    "maint": "med",
+    "doors": "2",
+    "persons": "4",
+    "safety": "high",
+    "class": "good",
+    "price": "low",
+    "boot": "med"
+  },
+  {
+    "maint": "vhigh",
+    "doors": "4",
+    "persons": "more",
+    "safety": "med",
+    "class": "unacc",
+    "price": "med",
+    "boot": "small"
+  },
+  {
+    "maint": "low",
+    "doors": "2",
+    "persons": "more",
+    "safety": "low",
+    "class": "unacc",
+    "price": "high",
+    "boot": "med"
+  },
+  {
+    "maint": "low",
+    "doors": "3",
+    "persons": "more",
+    "safety": "med",
+    "class": "acc",
+    "price": "high",
+    "boot": "med"
+  },
+  {
+    "maint": "high",
+    "doors": "4",
+    "persons": "more",
+    "safety": "high",
+    "class": "unacc",
+    "price": "vhigh",
+    "boot": "small"
+  },
+  {
+    "maint": "vhigh",
+    "doors": "5more",
+    "persons": "4",
+    "safety": "high",
+    "class": "acc",
+    "price": "med",
+    "boot": "big"
+  },
+  {
+    "maint": "low",
+    "doors": "5more",
+    "persons": "more",
+    "safety": "high",
+    "class": "acc",
+    "price": "high",
+    "boot": "big"
+  },
+  {
+    "maint": "high",
+    "doors": "3",
+    "persons": "2",
+    "safety": "high",
+    "class": "unacc",
+    "price": "vhigh",
+    "boot": "small"
+  },
+  {
+    "maint": "low",
+    "doors": "5more",
+    "persons": "4",
+    "safety": "low",
+    "class": "unacc",
+    "price": "low",
+    "boot": "small"
+  },
+  {
+    "maint": "high",
+    "doors": "5more",
+    "persons": "4",
+    "safety": "high",
+    "class": "acc",
+    "price": "med",
+    "boot": "big"
+  },
+  {
+    "maint": "vhigh",
+    "doors": "2",
+    "persons": "more",
+    "safety": "high",
+    "class": "unacc",
+    "price": "low",
+    "boot": "small"
+  },
+  {
+    "maint": "high",
+    "doors": "3",
+    "persons": "more",
+    "safety": "high",
+    "class": "acc",
+    "price": "med",
+    "boot": "small"
+  },
+  {
+    "maint": "vhigh",
+    "doors": "3",
+    "persons": "more",
+    "safety": "low",
+    "class": "unacc",
+    "price": "vhigh",
+    "boot": "big"
+  },
+  {
+    "maint": "low",
+    "doors": "2",
+    "persons": "more",
+    "safety": "low",
+    "class": "unacc",
+    "price": "vhigh",
+    "boot": "big"
+  },
+  {
+    "maint": "med",
+    "doors": "4",
+    "persons": "more",
+    "safety": "med",
+    "class": "acc",
+    "price": "med",
+    "boot": "big"
+  },
+  {
+    "maint": "med",
+    "doors": "2",
+    "persons": "2",
+    "safety": "low",
+    "class": "unacc",
+    "price": "vhigh",
+    "boot": "med"
+  },
+  {
+    "maint": "med",
+    "doors": "5more",
+    "persons": "2",
+    "safety": "med",
+    "class": "unacc",
+    "price": "low",
+    "boot": "med"
+  },
+  {
+    "maint": "high",
+    "doors": "3",
+    "persons": "more",
+    "safety": "low",
+    "class": "unacc",
+    "price": "med",
+    "boot": "med"
+  },
+  {
+    "maint": "vhigh",
+    "doors": "3",
+    "persons": "more",
+    "safety": "low",
+    "class": "unacc",
+    "price": "vhigh",
+    "boot": "small"
+  },
+  {
+    "maint": "low",
+    "doors": "3",
+    "persons": "4",
+    "safety": "low",
+    "class": "unacc",
+    "price": "high",
+    "boot": "big"
+  },
+  {
+    "maint": "vhigh",
+    "doors": "5more",
+    "persons": "more",
+    "safety": "med",
+    "class": "unacc",
+    "price": "vhigh",
+    "boot": "med"
+  },
+  {
+    "maint": "low",
+    "doors": "5more",
+    "persons": "more",
+    "safety": "med",
+    "class": "acc",
+    "price": "vhigh",
+    "boot": "med"
+  },
+  {
+    "maint": "med",
+    "doors": "5more",
+    "persons": "2",
+    "safety": "low",
+    "class": "unacc",
+    "price": "med",
+    "boot": "big"
+  },
+  {
+    "maint": "low",
+    "doors": "3",
+    "persons": "4",
+    "safety": "high",
+    "class": "acc",
+    "price": "high",
+    "boot": "big"
+  },
+  {
+    "maint": "low",
+    "doors": "3",
+    "persons": "2",
+    "safety": "med",
+    "class": "unacc",
+    "price": "med",
+    "boot": "small"
+  },
+  {
+    "maint": "high",
+    "doors": "4",
+    "persons": "more",
+    "safety": "high",
+    "class": "acc",
+    "price": "high",
+    "boot": "small"
+  },
+  {
+    "maint": "high",
+    "doors": "2",
+    "persons": "more",
+    "safety": "low",
+    "class": "unacc",
+    "price": "med",
+    "boot": "big"
+  },
+  {
+    "maint": "vhigh",
+    "doors": "3",
+    "persons": "4",
+    "safety": "low",
+    "class": "unacc",
+    "price": "high",
+    "boot": "small"
+  },
+  {
+    "maint": "med",
+    "doors": "3",
+    "persons": "more",
+    "safety": "low",
+    "class": "unacc",
+    "price": "low",
+    "boot": "small"
+  },
+  {
+    "maint": "med",
+    "doors": "4",
+    "persons": "more",
+    "safety": "med",
+    "class": "acc",
+    "price": "high",
+    "boot": "med"
+  },
+  {
+    "maint": "high",
+    "doors": "3",
+    "persons": "2",
+    "safety": "low",
+    "class": "unacc",
+    "price": "vhigh",
+    "boot": "med"
+  },
+  {
+    "maint": "vhigh",
+    "doors": "3",
+    "persons": "more",
+    "safety": "high",
+    "class": "acc",
+    "price": "low",
+    "boot": "big"
+  },
+  {
+    "maint": "med",
+    "doors": "5more",
+    "persons": "4",
+    "safety": "high",
+    "class": "acc",
+    "price": "vhigh",
+    "boot": "small"
+  },
+  {
+    "maint": "vhigh",
+    "doors": "5more",
+    "persons": "4",
+    "safety": "high",
+    "class": "unacc",
+    "price": "vhigh",
+    "boot": "big"
+  },
+  {
+    "maint": "med",
+    "doors": "4",
+    "persons": "2",
+    "safety": "high",
+    "class": "unacc",
+    "price": "med",
+    "boot": "small"
+  },
+  {
+    "maint": "vhigh",
+    "doors": "3",
+    "persons": "2",
+    "safety": "high",
+    "class": "unacc",
+    "price": "low",
+    "boot": "med"
+  },
+  {
+    "maint": "high",
+    "doors": "2",
+    "persons": "2",
+    "safety": "low",
+    "class": "unacc",
+    "price": "high",
+    "boot": "small"
+  },
+  {
+    "maint": "high",
+    "doors": "5more",
+    "persons": "more",
+    "safety": "med",
+    "class": "acc",
+    "price": "high",
+    "boot": "big"
+  },
+  {
+    "maint": "low",
+    "doors": "5more",
+    "persons": "more",
+    "safety": "high",
+    "class": "good",
+    "price": "med",
+    "boot": "small"
+  },
+  {
+    "maint": "med",
+    "doors": "2",
+    "persons": "4",
+    "safety": "high",
+    "class": "vgood",
+    "price": "med",
+    "boot": "big"
+  },
+  {
+    "maint": "low",
+    "doors": "3",
+    "persons": "2",
+    "safety": "med",
+    "class": "unacc",
+    "price": "low",
+    "boot": "med"
+  },
+  {
+    "maint": "high",
+    "doors": "4",
+    "persons": "2",
+    "safety": "med",
+    "class": "unacc",
+    "price": "vhigh",
+    "boot": "small"
+  },
+  {
+    "maint": "vhigh",
+    "doors": "3",
+    "persons": "4",
+    "safety": "med",
+    "class": "unacc",
+    "price": "high",
+    "boot": "med"
+  },
+  {
+    "maint": "high",
+    "doors": "5more",
+    "persons": "2",
+    "safety": "high",
+    "class": "unacc",
+    "price": "med",
+    "boot": "big"
+  },
+  {
+    "maint": "med",
+    "doors": "4",
+    "persons": "2",
+    "safety": "high",
+    "class": "unacc",
+    "price": "med",
+    "boot": "big"
+  },
+  {
+    "maint": "med",
+    "doors": "5more",
+    "persons": "more",
+    "safety": "med",
+    "class": "acc",
+    "price": "vhigh",
+    "boot": "big"
+  },
+  {
+    "maint": "high",
+    "doors": "4",
+    "persons": "4",
+    "safety": "med",
+    "class": "unacc",
+    "price": "vhigh",
+    "boot": "med"
+  },
+  {
+    "maint": "high",
+    "doors": "4",
+    "persons": "4",
+    "safety": "med",
+    "class": "acc",
+    "price": "high",
+    "boot": "big"
+  },
+  {
+    "maint": "med",
+    "doors": "4",
+    "persons": "2",
+    "safety": "med",
+    "class": "unacc",
+    "price": "med",
+    "boot": "med"
+  },
+  {
+    "maint": "high",
+    "doors": "5more",
+    "persons": "4",
+    "safety": "low",
+    "class": "unacc",
+    "price": "vhigh",
+    "boot": "med"
+  },
+  {
+    "maint": "low",
+    "doors": "4",
+    "persons": "4",
+    "safety": "med",
+    "class": "acc",
+    "price": "med",
+    "boot": "small"
+  },
+  {
+    "maint": "med",
+    "doors": "2",
+    "persons": "4",
+    "safety": "med",
+    "class": "acc",
+    "price": "med",
+    "boot": "big"
+  },
+  {
+    "maint": "med",
+    "doors": "5more",
+    "persons": "more",
+    "safety": "high",
+    "class": "acc",
+    "price": "high",
+    "boot": "small"
+  },
+  {
+    "maint": "vhigh",
+    "doors": "4",
+    "persons": "4",
+    "safety": "low",
+    "class": "unacc",
+    "price": "high",
+    "boot": "big"
+  },
+  {
+    "maint": "low",
+    "doors": "3",
+    "persons": "4",
+    "safety": "low",
+    "class": "unacc",
+    "price": "med",
+    "boot": "big"
+  },
+  {
+    "maint": "low",
+    "doors": "3",
+    "persons": "2",
+    "safety": "med",
+    "class": "unacc",
+    "price": "med",
+    "boot": "med"
+  },
+  {
+    "maint": "med",
+    "doors": "3",
+    "persons": "4",
+    "safety": "high",
+    "class": "good",
+    "price": "low",
+    "boot": "med"
+  },
+  {
+    "maint": "low",
+    "doors": "3",
+    "persons": "2",
+    "safety": "high",
+    "class": "unacc",
+    "price": "vhigh",
+    "boot": "big"
+  },
+  {
+    "maint": "high",
+    "doors": "3",
+    "persons": "more",
+    "safety": "low",
+    "class": "unacc",
+    "price": "high",
+    "boot": "med"
+  },
+  {
+    "maint": "low",
+    "doors": "5more",
+    "persons": "more",
+    "safety": "high",
+    "class": "good",
+    "price": "low",
+    "boot": "small"
+  },
+  {
+    "maint": "vhigh",
+    "doors": "4",
+    "persons": "more",
+    "safety": "med",
+    "class": "unacc",
+    "price": "low",
+    "boot": "small"
+  },
+  {
+    "maint": "med",
+    "doors": "5more",
+    "persons": "more",
+    "safety": "low",
+    "class": "unacc",
+    "price": "low",
+    "boot": "small"
+  },
+  {
+    "maint": "med",
+    "doors": "2",
+    "persons": "2",
+    "safety": "med",
+    "class": "unacc",
+    "price": "high",
+    "boot": "small"
+  },
+  {
+    "maint": "high",
+    "doors": "4",
+    "persons": "more",
+    "safety": "high",
+    "class": "acc",
+    "price": "med",
+    "boot": "small"
+  },
+  {
+    "maint": "vhigh",
+    "doors": "5more",
+    "persons": "4",
+    "safety": "low",
+    "class": "unacc",
+    "price": "vhigh",
+    "boot": "big"
+  },
+  {
+    "maint": "high",
+    "doors": "2",
+    "persons": "more",
+    "safety": "med",
+    "class": "unacc",
+    "price": "med",
+    "boot": "small"
+  },
+  {
+    "maint": "low",
+    "doors": "3",
+    "persons": "2",
+    "safety": "low",
+    "class": "unacc",
+    "price": "high",
+    "boot": "big"
+  },
+  {
+    "maint": "low",
+    "doors": "5more",
+    "persons": "more",
+    "safety": "high",
+    "class": "acc",
+    "price": "high",
+    "boot": "small"
+  },
+  {
+    "maint": "low",
+    "doors": "2",
+    "persons": "4",
+    "safety": "high",
+    "class": "good",
+    "price": "low",
+    "boot": "med"
+  },
+  {
+    "maint": "low",
+    "doors": "4",
+    "persons": "2",
+    "safety": "low",
+    "class": "unacc",
+    "price": "med",
+    "boot": "med"
+  },
+  {
+    "maint": "low",
+    "doors": "5more",
+    "persons": "4",
+    "safety": "low",
+    "class": "unacc",
+    "price": "low",
+    "boot": "big"
+  },
+  {
+    "maint": "low",
+    "doors": "5more",
+    "persons": "2",
+    "safety": "med",
+    "class": "unacc",
+    "price": "med",
+    "boot": "big"
+  },
+  {
+    "maint": "low",
+    "doors": "5more",
+    "persons": "4",
+    "safety": "med",
+    "class": "acc",
+    "price": "vhigh",
+    "boot": "big"
+  },
+  {
+    "maint": "low",
+    "doors": "4",
+    "persons": "2",
+    "safety": "high",
+    "class": "unacc",
+    "price": "high",
+    "boot": "big"
+  },
+  {
+    "maint": "low",
+    "doors": "2",
+    "persons": "2",
+    "safety": "high",
+    "class": "unacc",
+    "price": "low",
+    "boot": "med"
+  },
+  {
+    "maint": "vhigh",
+    "doors": "4",
+    "persons": "2",
+    "safety": "high",
+    "class": "unacc",
+    "price": "high",
+    "boot": "big"
+  },
+  {
+    "maint": "high",
+    "doors": "3",
+    "persons": "4",
+    "safety": "low",
+    "class": "unacc",
+    "price": "low",
+    "boot": "big"
+  },
+  {
+    "maint": "low",
+    "doors": "3",
+    "persons": "2",
+    "safety": "high",
+    "class": "unacc",
+    "price": "high",
+    "boot": "small"
+  },
+  {
+    "maint": "vhigh",
+    "doors": "4",
+    "persons": "4",
+    "safety": "high",
+    "class": "acc",
+    "price": "med",
+    "boot": "big"
+  },
+  {
+    "maint": "vhigh",
+    "doors": "5more",
+    "persons": "more",
+    "safety": "low",
+    "class": "unacc",
+    "price": "low",
+    "boot": "med"
+  },
+  {
+    "maint": "med",
+    "doors": "4",
+    "persons": "more",
+    "safety": "low",
+    "class": "unacc",
+    "price": "high",
+    "boot": "big"
+  },
+  {
+    "maint": "med",
+    "doors": "2",
+    "persons": "2",
+    "safety": "low",
+    "class": "unacc",
+    "price": "high",
+    "boot": "small"
+  },
+  {
+    "maint": "high",
+    "doors": "5more",
+    "persons": "2",
+    "safety": "med",
+    "class": "unacc",
+    "price": "low",
+    "boot": "small"
+  },
+  {
+    "maint": "high",
+    "doors": "3",
+    "persons": "2",
+    "safety": "med",
+    "class": "unacc",
+    "price": "vhigh",
+    "boot": "small"
+  },
+  {
+    "maint": "low",
+    "doors": "4",
+    "persons": "2",
+    "safety": "high",
+    "class": "unacc",
+    "price": "high",
+    "boot": "med"
+  },
+  {
+    "maint": "high",
+    "doors": "4",
+    "persons": "4",
+    "safety": "med",
+    "class": "unacc",
+    "price": "med",
+    "boot": "small"
+  },
+  {
+    "maint": "low",
+    "doors": "4",
+    "persons": "more",
+    "safety": "high",
+    "class": "good",
+    "price": "med",
+    "boot": "small"
+  },
+  {
+    "maint": "med",
+    "doors": "3",
+    "persons": "more",
+    "safety": "med",
+    "class": "acc",
+    "price": "high",
+    "boot": "med"
+  },
+  {
+    "maint": "high",
+    "doors": "4",
+    "persons": "more",
+    "safety": "med",
+    "class": "unacc",
+    "price": "med",
+    "boot": "small"
+  },
+  {
+    "maint": "vhigh",
+    "doors": "3",
+    "persons": "2",
+    "safety": "med",
+    "class": "unacc",
+    "price": "vhigh",
+    "boot": "big"
+  },
+  {
+    "maint": "high",
+    "doors": "3",
+    "persons": "4",
+    "safety": "med",
+    "class": "acc",
+    "price": "low",
+    "boot": "big"
+  },
+  {
+    "maint": "low",
+    "doors": "5more",
+    "persons": "2",
+    "safety": "high",
+    "class": "unacc",
+    "price": "med",
+    "boot": "small"
+  },
+  {
+    "maint": "high",
+    "doors": "5more",
+    "persons": "2",
+    "safety": "high",
+    "class": "unacc",
+    "price": "vhigh",
+    "boot": "med"
+  },
+  {
+    "maint": "low",
+    "doors": "5more",
+    "persons": "4",
+    "safety": "low",
+    "class": "unacc",
+    "price": "med",
+    "boot": "big"
+  },
+  {
+    "maint": "high",
+    "doors": "4",
+    "persons": "more",
+    "safety": "med",
+    "class": "acc",
+    "price": "high",
+    "boot": "med"
+  },
+  {
+    "maint": "low",
+    "doors": "3",
+    "persons": "2",
+    "safety": "high",
+    "class": "unacc",
+    "price": "med",
+    "boot": "small"
+  },
+  {
+    "maint": "high",
+    "doors": "2",
+    "persons": "more",
+    "safety": "med",
+    "class": "acc",
+    "price": "low",
+    "boot": "med"
+  },
+  {
+    "maint": "high",
+    "doors": "2",
+    "persons": "4",
+    "safety": "high",
+    "class": "acc",
+    "price": "high",
+    "boot": "small"
+  },
+  {
+    "maint": "med",
+    "doors": "2",
+    "persons": "4",
+    "safety": "med",
+    "class": "acc",
+    "price": "med",
+    "boot": "med"
+  },
+  {
+    "maint": "low",
+    "doors": "3",
+    "persons": "2",
+    "safety": "med",
+    "class": "unacc",
+    "price": "high",
+    "boot": "big"
+  },
+  {
+    "maint": "low",
+    "doors": "2",
+    "persons": "4",
+    "safety": "high",
+    "class": "vgood",
+    "price": "med",
+    "boot": "big"
+  },
+  {
+    "maint": "high",
+    "doors": "2",
+    "persons": "2",
+    "safety": "low",
+    "class": "unacc",
+    "price": "med",
+    "boot": "big"
+  },
+  {
+    "maint": "vhigh",
+    "doors": "4",
+    "persons": "4",
+    "safety": "low",
+    "class": "unacc",
+    "price": "med",
+    "boot": "big"
+  },
+  {
+    "maint": "high",
+    "doors": "4",
+    "persons": "4",
+    "safety": "low",
+    "class": "unacc",
+    "price": "vhigh",
+    "boot": "med"
+  },
+  {
+    "maint": "med",
+    "doors": "3",
+    "persons": "more",
+    "safety": "low",
+    "class": "unacc",
+    "price": "low",
+    "boot": "big"
+  },
+  {
+    "maint": "high",
+    "doors": "2",
+    "persons": "more",
+    "safety": "med",
+    "class": "acc",
+    "price": "high",
+    "boot": "big"
+  },
+  {
+    "maint": "low",
+    "doors": "3",
+    "persons": "2",
+    "safety": "med",
+    "class": "unacc",
+    "price": "vhigh",
+    "boot": "big"
+  },
+  {
+    "maint": "low",
+    "doors": "4",
+    "persons": "2",
+    "safety": "high",
+    "class": "unacc",
+    "price": "med",
+    "boot": "big"
+  },
+  {
+    "maint": "med",
+    "doors": "4",
+    "persons": "more",
+    "safety": "high",
+    "class": "vgood",
+    "price": "med",
+    "boot": "med"
+  },
+  {
+    "maint": "low",
+    "doors": "2",
+    "persons": "2",
+    "safety": "low",
+    "class": "unacc",
+    "price": "med",
+    "boot": "big"
+  },
+  {
+    "maint": "vhigh",
+    "doors": "3",
+    "persons": "more",
+    "safety": "low",
+    "class": "unacc",
+    "price": "med",
+    "boot": "big"
+  },
+  {
+    "maint": "med",
+    "doors": "4",
+    "persons": "4",
+    "safety": "low",
+    "class": "unacc",
+    "price": "low",
+    "boot": "small"
+  },
+  {
+    "maint": "low",
+    "doors": "5more",
+    "persons": "2",
+    "safety": "low",
+    "class": "unacc",
+    "price": "vhigh",
+    "boot": "small"
+  },
+  {
+    "maint": "vhigh",
+    "doors": "4",
+    "persons": "2",
+    "safety": "med",
+    "class": "unacc",
+    "price": "high",
+    "boot": "small"
+  },
+  {
+    "maint": "vhigh",
+    "doors": "4",
+    "persons": "4",
+    "safety": "high",
+    "class": "unacc",
+    "price": "vhigh",
+    "boot": "small"
+  },
+  {
+    "maint": "high",
+    "doors": "2",
+    "persons": "2",
+    "safety": "med",
+    "class": "unacc",
+    "price": "vhigh",
+    "boot": "small"
+  },
+  {
+    "maint": "med",
+    "doors": "4",
+    "persons": "more",
+    "safety": "med",
+    "class": "acc",
+    "price": "low",
+    "boot": "small"
+  },
+  {
+    "maint": "vhigh",
+    "doors": "5more",
+    "persons": "4",
+    "safety": "med",
+    "class": "unacc",
+    "price": "vhigh",
+    "boot": "small"
+  },
+  {
+    "maint": "vhigh",
+    "doors": "3",
+    "persons": "more",
+    "safety": "high",
+    "class": "unacc",
+    "price": "vhigh",
+    "boot": "small"
+  },
+  {
+    "maint": "high",
+    "doors": "4",
+    "persons": "4",
+    "safety": "high",
+    "class": "acc",
+    "price": "high",
+    "boot": "small"
+  },
+  {
+    "maint": "med",
+    "doors": "5more",
+    "persons": "4",
+    "safety": "low",
+    "class": "unacc",
+    "price": "med",
+    "boot": "big"
+  },
+  {
+    "maint": "high",
+    "doors": "3",
+    "persons": "4",
+    "safety": "med",
+    "class": "acc",
+    "price": "med",
+    "boot": "big"
+  },
+  {
+    "maint": "med",
+    "doors": "4",
+    "persons": "2",
+    "safety": "high",
+    "class": "unacc",
+    "price": "vhigh",
+    "boot": "med"
+  },
+  {
+    "maint": "vhigh",
+    "doors": "5more",
+    "persons": "more",
+    "safety": "low",
+    "class": "unacc",
+    "price": "vhigh",
+    "boot": "small"
+  },
+  {
+    "maint": "low",
+    "doors": "4",
+    "persons": "4",
+    "safety": "low",
+    "class": "unacc",
+    "price": "med",
+    "boot": "small"
+  },
+  {
+    "maint": "med",
+    "doors": "5more",
+    "persons": "4",
+    "safety": "med",
+    "class": "unacc",
+    "price": "vhigh",
+    "boot": "small"
+  },
+  {
+    "maint": "med",
+    "doors": "5more",
+    "persons": "4",
+    "safety": "high",
+    "class": "acc",
+    "price": "med",
+    "boot": "small"
+  },
+  {
+    "maint": "vhigh",
+    "doors": "5more",
+    "persons": "4",
+    "safety": "med",
+    "class": "acc",
+    "price": "med",
+    "boot": "big"
+  },
+  {
+    "maint": "low",
+    "doors": "5more",
+    "persons": "4",
+    "safety": "high",
+    "class": "acc",
+    "price": "vhigh",
+    "boot": "big"
+  },
+  {
+    "maint": "high",
+    "doors": "3",
+    "persons": "4",
+    "safety": "high",
+    "class": "acc",
+    "price": "high",
+    "boot": "med"
+  },
+  {
+    "maint": "low",
+    "doors": "5more",
+    "persons": "more",
+    "safety": "med",
+    "class": "acc",
+    "price": "high",
+    "boot": "big"
+  },
+  {
+    "maint": "vhigh",
+    "doors": "2",
+    "persons": "more",
+    "safety": "low",
+    "class": "unacc",
+    "price": "med",
+    "boot": "small"
+  },
+  {
+    "maint": "med",
+    "doors": "5more",
+    "persons": "more",
+    "safety": "low",
+    "class": "unacc",
+    "price": "med",
+    "boot": "med"
+  },
+  {
+    "maint": "med",
+    "doors": "3",
+    "persons": "2",
+    "safety": "med",
+    "class": "unacc",
+    "price": "low",
+    "boot": "big"
+  },
+  {
+    "maint": "med",
+    "doors": "2",
+    "persons": "4",
+    "safety": "low",
+    "class": "unacc",
+    "price": "high",
+    "boot": "small"
+  },
+  {
+    "maint": "low",
+    "doors": "4",
+    "persons": "2",
+    "safety": "med",
+    "class": "unacc",
+    "price": "vhigh",
+    "boot": "big"
+  },
+  {
+    "maint": "high",
+    "doors": "4",
+    "persons": "4",
+    "safety": "med",
+    "class": "unacc",
+    "price": "vhigh",
+    "boot": "small"
+  },
+  {
+    "maint": "med",
+    "doors": "5more",
+    "persons": "2",
+    "safety": "low",
+    "class": "unacc",
+    "price": "med",
+    "boot": "med"
+  },
+  {
+    "maint": "low",
+    "doors": "5more",
+    "persons": "more",
+    "safety": "med",
+    "class": "unacc",
+    "price": "vhigh",
+    "boot": "small"
+  },
+  {
+    "maint": "med",
+    "doors": "3",
+    "persons": "2",
+    "safety": "high",
+    "class": "unacc",
+    "price": "med",
+    "boot": "small"
+  },
+  {
+    "maint": "high",
+    "doors": "2",
+    "persons": "4",
+    "safety": "med",
+    "class": "unacc",
+    "price": "high",
+    "boot": "small"
+  },
+  {
+    "maint": "vhigh",
+    "doors": "3",
+    "persons": "2",
+    "safety": "med",
+    "class": "unacc",
+    "price": "high",
+    "boot": "big"
+  },
+  {
+    "maint": "med",
+    "doors": "4",
+    "persons": "more",
+    "safety": "high",
+    "class": "vgood",
+    "price": "low",
+    "boot": "big"
+  },
+  {
+    "maint": "vhigh",
+    "doors": "3",
+    "persons": "4",
+    "safety": "low",
+    "class": "unacc",
+    "price": "vhigh",
+    "boot": "med"
+  },
+  {
+    "maint": "high",
+    "doors": "5more",
+    "persons": "4",
+    "safety": "low",
+    "class": "unacc",
+    "price": "med",
+    "boot": "big"
+  },
+  {
+    "maint": "high",
+    "doors": "5more",
+    "persons": "4",
+    "safety": "med",
+    "class": "unacc",
+    "price": "vhigh",
+    "boot": "big"
+  },
+  {
+    "maint": "high",
+    "doors": "4",
+    "persons": "more",
+    "safety": "med",
+    "class": "acc",
+    "price": "low",
+    "boot": "small"
+  },
+  {
+    "maint": "low",
+    "doors": "5more",
+    "persons": "2",
+    "safety": "high",
+    "class": "unacc",
+    "price": "high",
+    "boot": "small"
+  },
+  {
+    "maint": "low",
+    "doors": "4",
+    "persons": "more",
+    "safety": "high",
+    "class": "vgood",
+    "price": "low",
+    "boot": "med"
+  },
+  {
+    "maint": "med",
+    "doors": "4",
+    "persons": "2",
+    "safety": "med",
+    "class": "unacc",
+    "price": "low",
+    "boot": "small"
+  },
+  {
+    "maint": "high",
+    "doors": "4",
+    "persons": "2",
+    "safety": "med",
+    "class": "unacc",
+    "price": "high",
+    "boot": "big"
+  },
+  {
+    "maint": "vhigh",
+    "doors": "5more",
+    "persons": "4",
+    "safety": "low",
+    "class": "unacc",
+    "price": "med",
+    "boot": "med"
+  },
+  {
+    "maint": "vhigh",
+    "doors": "4",
+    "persons": "4",
+    "safety": "high",
+    "class": "unacc",
+    "price": "high",
+    "boot": "med"
+  },
+  {
+    "maint": "high",
+    "doors": "5more",
+    "persons": "4",
+    "safety": "high",
+    "class": "acc",
+    "price": "high",
+    "boot": "med"
+  },
+  {
+    "maint": "low",
+    "doors": "4",
+    "persons": "4",
+    "safety": "low",
+    "class": "unacc",
+    "price": "low",
+    "boot": "big"
+  },
+  {
+    "maint": "med",
+    "doors": "4",
+    "persons": "4",
+    "safety": "high",
+    "class": "acc",
+    "price": "med",
+    "boot": "small"
+  },
+  {
+    "maint": "vhigh",
+    "doors": "4",
+    "persons": "2",
+    "safety": "high",
+    "class": "unacc",
+    "price": "low",
+    "boot": "med"
+  },
+  {
+    "maint": "low",
+    "doors": "3",
+    "persons": "4",
+    "safety": "med",
+    "class": "unacc",
+    "price": "vhigh",
+    "boot": "med"
+  },
+  {
+    "maint": "low",
+    "doors": "3",
+    "persons": "more",
+    "safety": "low",
+    "class": "unacc",
+    "price": "high",
+    "boot": "small"
+  },
+  {
+    "maint": "vhigh",
+    "doors": "2",
+    "persons": "2",
+    "safety": "high",
+    "class": "unacc",
+    "price": "vhigh",
+    "boot": "med"
+  },
+  {
+    "maint": "high",
+    "doors": "3",
+    "persons": "more",
+    "safety": "low",
+    "class": "unacc",
+    "price": "vhigh",
+    "boot": "big"
+  },
+  {
+    "maint": "low",
+    "doors": "5more",
+    "persons": "more",
+    "safety": "low",
+    "class": "unacc",
+    "price": "high",
+    "boot": "med"
+  },
+  {
+    "maint": "high",
+    "doors": "3",
+    "persons": "2",
+    "safety": "med",
+    "class": "unacc",
+    "price": "low",
+    "boot": "small"
+  },
+  {
+    "maint": "med",
+    "doors": "4",
+    "persons": "2",
+    "safety": "low",
+    "class": "unacc",
+    "price": "med",
+    "boot": "big"
+  },
+  {
+    "maint": "vhigh",
+    "doors": "5more",
+    "persons": "4",
+    "safety": "low",
+    "class": "unacc",
+    "price": "low",
+    "boot": "big"
+  },
+  {
+    "maint": "low",
+    "doors": "3",
+    "persons": "4",
+    "safety": "high",
+    "class": "vgood",
+    "price": "med",
+    "boot": "big"
+  },
+  {
+    "maint": "vhigh",
+    "doors": "4",
+    "persons": "4",
+    "safety": "low",
+    "class": "unacc",
+    "price": "low",
+    "boot": "big"
+  },
+  {
+    "maint": "med",
+    "doors": "3",
+    "persons": "more",
+    "safety": "high",
+    "class": "vgood",
+    "price": "med",
+    "boot": "med"
+  },
+  {
+    "maint": "vhigh",
+    "doors": "3",
+    "persons": "4",
+    "safety": "high",
+    "class": "unacc",
+    "price": "high",
+    "boot": "big"
+  },
+  {
+    "maint": "high",
+    "doors": "2",
+    "persons": "more",
+    "safety": "low",
+    "class": "unacc",
+    "price": "high",
+    "boot": "med"
+  },
+  {
+    "maint": "med",
+    "doors": "5more",
+    "persons": "4",
+    "safety": "med",
+    "class": "acc",
+    "price": "vhigh",
+    "boot": "big"
+  },
+  {
+    "maint": "vhigh",
+    "doors": "5more",
+    "persons": "2",
+    "safety": "med",
+    "class": "unacc",
+    "price": "med",
+    "boot": "small"
+  },
+  {
+    "maint": "med",
+    "doors": "2",
+    "persons": "more",
+    "safety": "med",
+    "class": "acc",
+    "price": "high",
+    "boot": "big"
+  },
+  {
+    "maint": "med",
+    "doors": "3",
+    "persons": "2",
+    "safety": "med",
+    "class": "unacc",
+    "price": "med",
+    "boot": "small"
+  },
+  {
+    "maint": "high",
+    "doors": "2",
+    "persons": "more",
+    "safety": "med",
+    "class": "unacc",
+    "price": "vhigh",
+    "boot": "big"
+  },
+  {
+    "maint": "high",
+    "doors": "5more",
+    "persons": "4",
+    "safety": "med",
+    "class": "acc",
+    "price": "low",
+    "boot": "med"
+  },
+  {
+    "maint": "high",
+    "doors": "4",
+    "persons": "4",
+    "safety": "med",
+    "class": "acc",
+    "price": "high",
+    "boot": "med"
+  },
+  {
+    "maint": "vhigh",
+    "doors": "5more",
+    "persons": "2",
+    "safety": "low",
+    "class": "unacc",
+    "price": "low",
+    "boot": "med"
+  },
+  {
+    "maint": "vhigh",
+    "doors": "2",
+    "persons": "more",
+    "safety": "med",
+    "class": "unacc",
+    "price": "med",
+    "boot": "small"
+  },
+  {
+    "maint": "low",
+    "doors": "3",
+    "persons": "2",
+    "safety": "low",
+    "class": "unacc",
+    "price": "med",
+    "boot": "med"
+  },
+  {
+    "maint": "vhigh",
+    "doors": "3",
+    "persons": "more",
+    "safety": "high",
+    "class": "acc",
+    "price": "low",
+    "boot": "small"
+  },
+  {
+    "maint": "med",
+    "doors": "4",
+    "persons": "4",
+    "safety": "low",
+    "class": "unacc",
+    "price": "vhigh",
+    "boot": "big"
+  },
+  {
+    "maint": "vhigh",
+    "doors": "5more",
+    "persons": "more",
+    "safety": "low",
+    "class": "unacc",
+    "price": "high",
+    "boot": "small"
+  },
+  {
+    "maint": "high",
+    "doors": "5more",
+    "persons": "4",
+    "safety": "high",
+    "class": "acc",
+    "price": "low",
+    "boot": "small"
+  },
+  {
+    "maint": "vhigh",
+    "doors": "2",
+    "persons": "2",
+    "safety": "med",
+    "class": "unacc",
+    "price": "high",
+    "boot": "small"
+  },
+  {
+    "maint": "vhigh",
+    "doors": "3",
+    "persons": "more",
+    "safety": "low",
+    "class": "unacc",
+    "price": "low",
+    "boot": "big"
+  },
+  {
+    "maint": "vhigh",
+    "doors": "4",
+    "persons": "more",
+    "safety": "high",
+    "class": "acc",
+    "price": "med",
+    "boot": "med"
+  },
+  {
+    "maint": "med",
+    "doors": "5more",
+    "persons": "4",
+    "safety": "low",
+    "class": "unacc",
+    "price": "low",
+    "boot": "med"
+  },
+  {
+    "maint": "low",
+    "doors": "5more",
+    "persons": "2",
+    "safety": "med",
+    "class": "unacc",
+    "price": "vhigh",
+    "boot": "big"
+  },
+  {
+    "maint": "med",
+    "doors": "5more",
+    "persons": "4",
+    "safety": "med",
+    "class": "good",
+    "price": "low",
+    "boot": "med"
+  },
+  {
+    "maint": "med",
+    "doors": "4",
+    "persons": "4",
+    "safety": "high",
+    "class": "vgood",
+    "price": "med",
+    "boot": "med"
+  },
+  {
+    "maint": "high",
+    "doors": "4",
+    "persons": "4",
+    "safety": "high",
+    "class": "vgood",
+    "price": "low",
+    "boot": "big"
+  },
+  {
+    "maint": "low",
+    "doors": "3",
+    "persons": "4",
+    "safety": "low",
+    "class": "unacc",
+    "price": "low",
+    "boot": "small"
+  },
+  {
+    "maint": "high",
+    "doors": "5more",
+    "persons": "2",
+    "safety": "high",
+    "class": "unacc",
+    "price": "med",
+    "boot": "small"
+  },
+  {
+    "maint": "low",
+    "doors": "2",
+    "persons": "4",
+    "safety": "low",
+    "class": "unacc",
+    "price": "low",
+    "boot": "big"
+  },
+  {
+    "maint": "high",
+    "doors": "5more",
+    "persons": "4",
+    "safety": "high",
+    "class": "unacc",
+    "price": "vhigh",
+    "boot": "small"
+  },
+  {
+    "maint": "high",
+    "doors": "4",
+    "persons": "2",
+    "safety": "high",
+    "class": "unacc",
+    "price": "high",
+    "boot": "med"
+  },
+  {
+    "maint": "med",
+    "doors": "3",
+    "persons": "more",
+    "safety": "high",
+    "class": "good",
+    "price": "low",
+    "boot": "small"
+  },
+  {
+    "maint": "vhigh",
+    "doors": "2",
+    "persons": "more",
+    "safety": "low",
+    "class": "unacc",
+    "price": "med",
+    "boot": "big"
+  },
+  {
+    "maint": "vhigh",
+    "doors": "2",
+    "persons": "more",
+    "safety": "med",
+    "class": "unacc",
+    "price": "vhigh",
+    "boot": "med"
+  },
+  {
+    "maint": "high",
+    "doors": "5more",
+    "persons": "2",
+    "safety": "med",
+    "class": "unacc",
+    "price": "med",
+    "boot": "small"
+  },
+  {
+    "maint": "med",
+    "doors": "4",
+    "persons": "more",
+    "safety": "low",
+    "class": "unacc",
+    "price": "med",
+    "boot": "big"
+  },
+  {
+    "maint": "med",
+    "doors": "3",
+    "persons": "4",
+    "safety": "high",
+    "class": "acc",
+    "price": "vhigh",
+    "boot": "big"
+  },
+  {
+    "maint": "med",
+    "doors": "5more",
+    "persons": "4",
+    "safety": "med",
+    "class": "acc",
+    "price": "med",
+    "boot": "big"
+  },
+  {
+    "maint": "high",
+    "doors": "2",
+    "persons": "more",
+    "safety": "low",
+    "class": "unacc",
+    "price": "vhigh",
+    "boot": "big"
+  },
+  {
+    "maint": "vhigh",
+    "doors": "2",
+    "persons": "more",
+    "safety": "low",
+    "class": "unacc",
+    "price": "vhigh",
+    "boot": "small"
+  },
+  {
+    "maint": "med",
+    "doors": "5more",
+    "persons": "more",
+    "safety": "med",
+    "class": "good",
+    "price": "low",
+    "boot": "big"
+  },
+  {
+    "maint": "vhigh",
+    "doors": "2",
+    "persons": "4",
+    "safety": "low",
+    "class": "unacc",
+    "price": "vhigh",
+    "boot": "small"
+  },
+  {
+    "maint": "low",
+    "doors": "2",
+    "persons": "2",
+    "safety": "low",
+    "class": "unacc",
+    "price": "low",
+    "boot": "med"
+  },
+  {
+    "maint": "med",
+    "doors": "3",
+    "persons": "4",
+    "safety": "low",
+    "class": "unacc",
+    "price": "high",
+    "boot": "big"
+  },
+  {
+    "maint": "high",
+    "doors": "2",
+    "persons": "4",
+    "safety": "low",
+    "class": "unacc",
+    "price": "high",
+    "boot": "small"
+  },
+  {
+    "maint": "low",
+    "doors": "4",
+    "persons": "4",
+    "safety": "med",
+    "class": "acc",
+    "price": "vhigh",
+    "boot": "big"
+  },
+  {
+    "maint": "vhigh",
+    "doors": "3",
+    "persons": "4",
+    "safety": "low",
+    "class": "unacc",
+    "price": "med",
+    "boot": "med"
+  },
+  {
+    "maint": "med",
+    "doors": "3",
+    "persons": "more",
+    "safety": "high",
+    "class": "acc",
+    "price": "high",
+    "boot": "big"
+  },
+  {
+    "maint": "low",
+    "doors": "5more",
+    "persons": "2",
+    "safety": "med",
+    "class": "unacc",
+    "price": "low",
+    "boot": "med"
+  },
+  {
+    "maint": "low",
+    "doors": "2",
+    "persons": "more",
+    "safety": "low",
+    "class": "unacc",
+    "price": "low",
+    "boot": "small"
+  },
+  {
+    "maint": "vhigh",
+    "doors": "2",
+    "persons": "2",
+    "safety": "low",
+    "class": "unacc",
+    "price": "vhigh",
+    "boot": "big"
+  },
+  {
+    "maint": "med",
+    "doors": "5more",
+    "persons": "more",
+    "safety": "low",
+    "class": "unacc",
+    "price": "low",
+    "boot": "med"
+  },
+  {
+    "maint": "med",
+    "doors": "5more",
+    "persons": "4",
+    "safety": "high",
+    "class": "vgood",
+    "price": "med",
+    "boot": "big"
+  },
+  {
+    "maint": "high",
+    "doors": "3",
+    "persons": "more",
+    "safety": "high",
+    "class": "acc",
+    "price": "low",
+    "boot": "small"
+  },
+  {
+    "maint": "med",
+    "doors": "2",
+    "persons": "2",
+    "safety": "high",
+    "class": "unacc",
+    "price": "vhigh",
+    "boot": "big"
+  },
+  {
+    "maint": "vhigh",
+    "doors": "3",
+    "persons": "4",
+    "safety": "low",
+    "class": "unacc",
+    "price": "low",
+    "boot": "big"
+  },
+  {
+    "maint": "vhigh",
+    "doors": "2",
+    "persons": "4",
+    "safety": "high",
+    "class": "acc",
+    "price": "med",
+    "boot": "small"
+  },
+  {
+    "maint": "low",
+    "doors": "2",
+    "persons": "more",
+    "safety": "med",
+    "class": "unacc",
+    "price": "high",
+    "boot": "small"
+  },
+  {
+    "maint": "low",
+    "doors": "2",
+    "persons": "more",
+    "safety": "med",
+    "class": "unacc",
+    "price": "vhigh",
+    "boot": "med"
+  },
+  {
+    "maint": "low",
+    "doors": "5more",
+    "persons": "2",
+    "safety": "low",
+    "class": "unacc",
+    "price": "med",
+    "boot": "big"
+  },
+  {
+    "maint": "med",
+    "doors": "5more",
+    "persons": "2",
+    "safety": "med",
+    "class": "unacc",
+    "price": "low",
+    "boot": "small"
+  },
+  {
+    "maint": "low",
+    "doors": "2",
+    "persons": "2",
+    "safety": "high",
+    "class": "unacc",
+    "price": "vhigh",
+    "boot": "med"
+  },
+  {
+    "maint": "vhigh",
+    "doors": "4",
+    "persons": "4",
+    "safety": "high",
+    "class": "unacc",
+    "price": "vhigh",
+    "boot": "med"
+  },
+  {
+    "maint": "med",
+    "doors": "5more",
+    "persons": "2",
+    "safety": "med",
+    "class": "unacc",
+    "price": "high",
+    "boot": "small"
+  },
+  {
+    "maint": "med",
+    "doors": "2",
+    "persons": "4",
+    "safety": "low",
+    "class": "unacc",
+    "price": "high",
+    "boot": "big"
+  },
+  {
+    "maint": "low",
+    "doors": "3",
+    "persons": "4",
+    "safety": "high",
+    "class": "acc",
+    "price": "high",
+    "boot": "med"
+  },
+  {
+    "maint": "med",
+    "doors": "2",
+    "persons": "2",
+    "safety": "high",
+    "class": "unacc",
+    "price": "med",
+    "boot": "med"
+  },
+  {
+    "maint": "vhigh",
+    "doors": "2",
+    "persons": "2",
+    "safety": "med",
+    "class": "unacc",
+    "price": "low",
+    "boot": "big"
+  },
+  {
+    "maint": "high",
+    "doors": "4",
+    "persons": "more",
+    "safety": "med",
+    "class": "unacc",
+    "price": "vhigh",
+    "boot": "small"
+  },
+  {
+    "maint": "med",
+    "doors": "4",
+    "persons": "more",
+    "safety": "low",
+    "class": "unacc",
+    "price": "high",
+    "boot": "med"
+  },
+  {
+    "maint": "med",
+    "doors": "2",
+    "persons": "2",
+    "safety": "med",
+    "class": "unacc",
+    "price": "med",
+    "boot": "med"
+  },
+  {
+    "maint": "high",
+    "doors": "2",
+    "persons": "4",
+    "safety": "high",
+    "class": "acc",
+    "price": "med",
+    "boot": "med"
+  },
+  {
+    "maint": "high",
+    "doors": "2",
+    "persons": "more",
+    "safety": "med",
+    "class": "unacc",
+    "price": "med",
+    "boot": "med"
+  },
+  {
+    "maint": "med",
+    "doors": "3",
+    "persons": "2",
+    "safety": "low",
+    "class": "unacc",
+    "price": "low",
+    "boot": "med"
+  },
+  {
+    "maint": "vhigh",
+    "doors": "4",
+    "persons": "4",
+    "safety": "med",
+    "class": "unacc",
+    "price": "high",
+    "boot": "med"
+  },
+  {
+    "maint": "low",
+    "doors": "5more",
+    "persons": "4",
+    "safety": "high",
+    "class": "vgood",
+    "price": "low",
+    "boot": "big"
+  },
+  {
+    "maint": "vhigh",
+    "doors": "2",
+    "persons": "more",
+    "safety": "low",
+    "class": "unacc",
+    "price": "high",
+    "boot": "small"
+  },
+  {
+    "maint": "low",
+    "doors": "3",
+    "persons": "4",
+    "safety": "low",
+    "class": "unacc",
+    "price": "med",
+    "boot": "med"
+  },
+  {
+    "maint": "low",
+    "doors": "4",
+    "persons": "4",
+    "safety": "med",
+    "class": "unacc",
+    "price": "high",
+    "boot": "small"
+  },
+  {
+    "maint": "med",
+    "doors": "2",
+    "persons": "more",
+    "safety": "low",
+    "class": "unacc",
+    "price": "med",
+    "boot": "med"
+  },
+  {
+    "maint": "low",
+    "doors": "4",
+    "persons": "more",
+    "safety": "low",
+    "class": "unacc",
+    "price": "low",
+    "boot": "big"
+  },
+  {
+    "maint": "high",
+    "doors": "5more",
+    "persons": "4",
+    "safety": "high",
+    "class": "acc",
+    "price": "med",
+    "boot": "small"
+  },
+  {
+    "maint": "high",
+    "doors": "3",
+    "persons": "2",
+    "safety": "low",
+    "class": "unacc",
+    "price": "high",
+    "boot": "med"
+  },
+  {
+    "maint": "low",
+    "doors": "4",
+    "persons": "4",
+    "safety": "med",
+    "class": "good",
+    "price": "med",
+    "boot": "med"
+  },
+  {
+    "maint": "high",
+    "doors": "4",
+    "persons": "2",
+    "safety": "low",
+    "class": "unacc",
+    "price": "low",
+    "boot": "small"
+  },
+  {
+    "maint": "low",
+    "doors": "4",
+    "persons": "more",
+    "safety": "med",
+    "class": "good",
+    "price": "low",
+    "boot": "med"
+  },
+  {
+    "maint": "high",
+    "doors": "2",
+    "persons": "more",
+    "safety": "low",
+    "class": "unacc",
+    "price": "high",
+    "boot": "small"
+  },
+  {
+    "maint": "vhigh",
+    "doors": "2",
+    "persons": "more",
+    "safety": "low",
+    "class": "unacc",
+    "price": "vhigh",
+    "boot": "big"
+  },
+  {
+    "maint": "low",
+    "doors": "4",
+    "persons": "4",
+    "safety": "med",
+    "class": "acc",
+    "price": "vhigh",
+    "boot": "med"
+  },
+  {
+    "maint": "med",
+    "doors": "3",
+    "persons": "4",
+    "safety": "high",
+    "class": "acc",
+    "price": "med",
+    "boot": "med"
+  },
+  {
+    "maint": "med",
+    "doors": "5more",
+    "persons": "2",
+    "safety": "low",
+    "class": "unacc",
+    "price": "low",
+    "boot": "med"
+  },
+  {
+    "maint": "med",
+    "doors": "2",
+    "persons": "4",
+    "safety": "low",
+    "class": "unacc",
+    "price": "med",
+    "boot": "small"
+  },
+  {
+    "maint": "med",
+    "doors": "5more",
+    "persons": "4",
+    "safety": "med",
+    "class": "acc",
+    "price": "med",
+    "boot": "small"
+  },
+  {
+    "maint": "med",
+    "doors": "2",
+    "persons": "4",
+    "safety": "low",
+    "class": "unacc",
+    "price": "med",
+    "boot": "big"
+  },
+  {
+    "maint": "vhigh",
+    "doors": "2",
+    "persons": "2",
+    "safety": "med",
+    "class": "unacc",
+    "price": "low",
+    "boot": "med"
+  },
+  {
+    "maint": "high",
+    "doors": "4",
+    "persons": "more",
+    "safety": "high",
+    "class": "vgood",
+    "price": "low",
+    "boot": "big"
+  },
+  {
+    "maint": "med",
+    "doors": "3",
+    "persons": "more",
+    "safety": "med",
+    "class": "acc",
+    "price": "high",
+    "boot": "big"
+  },
+  {
+    "maint": "med",
+    "doors": "2",
+    "persons": "4",
+    "safety": "med",
+    "class": "unacc",
+    "price": "high",
+    "boot": "small"
+  },
+  {
+    "maint": "high",
+    "doors": "3",
+    "persons": "2",
+    "safety": "med",
+    "class": "unacc",
+    "price": "low",
+    "boot": "med"
+  },
+  {
+    "maint": "high",
+    "doors": "2",
+    "persons": "2",
+    "safety": "low",
+    "class": "unacc",
+    "price": "low",
+    "boot": "small"
+  },
+  {
+    "maint": "med",
+    "doors": "4",
+    "persons": "4",
+    "safety": "low",
+    "class": "unacc",
+    "price": "vhigh",
+    "boot": "med"
+  },
+  {
+    "maint": "high",
+    "doors": "2",
+    "persons": "more",
+    "safety": "med",
+    "class": "unacc",
+    "price": "low",
+    "boot": "small"
+  },
+  {
+    "maint": "vhigh",
+    "doors": "5more",
+    "persons": "2",
+    "safety": "low",
+    "class": "unacc",
+    "price": "high",
+    "boot": "big"
+  },
+  {
+    "maint": "high",
+    "doors": "2",
+    "persons": "more",
+    "safety": "low",
+    "class": "unacc",
+    "price": "vhigh",
+    "boot": "small"
+  },
+  {
+    "maint": "vhigh",
+    "doors": "5more",
+    "persons": "4",
+    "safety": "low",
+    "class": "unacc",
+    "price": "low",
+    "boot": "small"
+  },
+  {
+    "maint": "vhigh",
+    "doors": "5more",
+    "persons": "2",
+    "safety": "low",
+    "class": "unacc",
+    "price": "high",
+    "boot": "small"
+  },
+  {
+    "maint": "low",
+    "doors": "5more",
+    "persons": "4",
+    "safety": "high",
+    "class": "acc",
+    "price": "vhigh",
+    "boot": "med"
+  },
+  {
+    "maint": "vhigh",
+    "doors": "5more",
+    "persons": "4",
+    "safety": "high",
+    "class": "acc",
+    "price": "low",
+    "boot": "big"
+  },
+  {
+    "maint": "high",
+    "doors": "5more",
+    "persons": "2",
+    "safety": "high",
+    "class": "unacc",
+    "price": "high",
+    "boot": "small"
+  },
+  {
+    "maint": "med",
+    "doors": "4",
+    "persons": "4",
+    "safety": "low",
+    "class": "unacc",
+    "price": "vhigh",
+    "boot": "small"
+  },
+  {
+    "maint": "med",
+    "doors": "3",
+    "persons": "2",
+    "safety": "high",
+    "class": "unacc",
+    "price": "low",
+    "boot": "med"
+  },
+  {
+    "maint": "high",
+    "doors": "3",
+    "persons": "more",
+    "safety": "med",
+    "class": "acc",
+    "price": "med",
+    "boot": "big"
+  },
+  {
+    "maint": "med",
+    "doors": "4",
+    "persons": "more",
+    "safety": "low",
+    "class": "unacc",
+    "price": "vhigh",
+    "boot": "med"
+  },
+  {
+    "maint": "vhigh",
+    "doors": "5more",
+    "persons": "4",
+    "safety": "med",
+    "class": "acc",
+    "price": "low",
+    "boot": "big"
+  },
+  {
+    "maint": "high",
+    "doors": "5more",
+    "persons": "more",
+    "safety": "low",
+    "class": "unacc",
+    "price": "vhigh",
+    "boot": "small"
+  },
+  {
+    "maint": "low",
+    "doors": "2",
+    "persons": "4",
+    "safety": "high",
+    "class": "good",
+    "price": "low",
+    "boot": "small"
+  },
+  {
+    "maint": "low",
+    "doors": "4",
+    "persons": "2",
+    "safety": "med",
+    "class": "unacc",
+    "price": "med",
+    "boot": "small"
+  },
+  {
+    "maint": "vhigh",
+    "doors": "5more",
+    "persons": "more",
+    "safety": "low",
+    "class": "unacc",
+    "price": "med",
+    "boot": "big"
+  },
+  {
+    "maint": "vhigh",
+    "doors": "3",
+    "persons": "4",
+    "safety": "med",
+    "class": "unacc",
+    "price": "vhigh",
+    "boot": "big"
+  },
+  {
+    "maint": "low",
+    "doors": "2",
+    "persons": "2",
+    "safety": "low",
+    "class": "unacc",
+    "price": "vhigh",
+    "boot": "small"
+  },
+  {
+    "maint": "med",
+    "doors": "4",
+    "persons": "2",
+    "safety": "low",
+    "class": "unacc",
+    "price": "high",
+    "boot": "big"
+  },
+  {
+    "maint": "high",
+    "doors": "2",
+    "persons": "4",
+    "safety": "low",
+    "class": "unacc",
+    "price": "low",
+    "boot": "med"
+  },
+  {
+    "maint": "high",
+    "doors": "4",
+    "persons": "more",
+    "safety": "med",
+    "class": "unacc",
+    "price": "vhigh",
+    "boot": "med"
+  },
+  {
+    "maint": "low",
+    "doors": "4",
+    "persons": "2",
+    "safety": "low",
+    "class": "unacc",
+    "price": "med",
+    "boot": "big"
+  },
+  {
+    "maint": "low",
+    "doors": "2",
+    "persons": "2",
+    "safety": "high",
+    "class": "unacc",
+    "price": "high",
+    "boot": "med"
+  },
+  {
+    "maint": "high",
+    "doors": "5more",
+    "persons": "more",
+    "safety": "low",
+    "class": "unacc",
+    "price": "high",
+    "boot": "big"
+  },
+  {
+    "maint": "vhigh",
+    "doors": "5more",
+    "persons": "2",
+    "safety": "med",
+    "class": "unacc",
+    "price": "low",
+    "boot": "med"
+  },
+  {
+    "maint": "vhigh",
+    "doors": "2",
+    "persons": "more",
+    "safety": "high",
+    "class": "acc",
+    "price": "low",
+    "boot": "med"
+  },
+  {
+    "maint": "high",
+    "doors": "2",
+    "persons": "4",
+    "safety": "med",
+    "class": "acc",
+    "price": "med",
+    "boot": "big"
+  },
+  {
+    "maint": "med",
+    "doors": "2",
+    "persons": "4",
+    "safety": "med",
+    "class": "acc",
+    "price": "vhigh",
+    "boot": "big"
+  },
+  {
+    "maint": "high",
+    "doors": "5more",
+    "persons": "more",
+    "safety": "low",
+    "class": "unacc",
+    "price": "vhigh",
+    "boot": "big"
+  },
+  {
+    "maint": "med",
+    "doors": "2",
+    "persons": "more",
+    "safety": "low",
+    "class": "unacc",
+    "price": "high",
+    "boot": "small"
+  },
+  {
+    "maint": "high",
+    "doors": "3",
+    "persons": "4",
+    "safety": "low",
+    "class": "unacc",
+    "price": "vhigh",
+    "boot": "small"
+  },
+  {
+    "maint": "med",
+    "doors": "2",
+    "persons": "more",
+    "safety": "low",
+    "class": "unacc",
+    "price": "high",
+    "boot": "big"
+  },
+  {
+    "maint": "med",
+    "doors": "5more",
+    "persons": "more",
+    "safety": "med",
+    "class": "acc",
+    "price": "med",
+    "boot": "med"
+  },
+  {
+    "maint": "low",
+    "doors": "5more",
+    "persons": "4",
+    "safety": "med",
+    "class": "good",
+    "price": "med",
+    "boot": "big"
+  },
+  {
+    "maint": "vhigh",
+    "doors": "2",
+    "persons": "4",
+    "safety": "low",
+    "class": "unacc",
+    "price": "high",
+    "boot": "big"
+  },
+  {
+    "maint": "high",
+    "doors": "4",
+    "persons": "more",
+    "safety": "low",
+    "class": "unacc",
+    "price": "high",
+    "boot": "big"
+  },
+  {
+    "maint": "low",
+    "doors": "2",
+    "persons": "4",
+    "safety": "med",
+    "class": "acc",
+    "price": "vhigh",
+    "boot": "big"
+  },
+  {
+    "maint": "high",
+    "doors": "3",
+    "persons": "more",
+    "safety": "high",
+    "class": "acc",
+    "price": "med",
+    "boot": "big"
+  },
+  {
+    "maint": "med",
+    "doors": "5more",
+    "persons": "2",
+    "safety": "high",
+    "class": "unacc",
+    "price": "low",
+    "boot": "med"
+  },
+  {
+    "maint": "low",
+    "doors": "2",
+    "persons": "4",
+    "safety": "low",
+    "class": "unacc",
+    "price": "med",
+    "boot": "big"
+  },
+  {
+    "maint": "high",
+    "doors": "2",
+    "persons": "2",
+    "safety": "low",
+    "class": "unacc",
+    "price": "high",
+    "boot": "med"
+  },
+  {
+    "maint": "med",
+    "doors": "3",
+    "persons": "more",
+    "safety": "med",
+    "class": "acc",
+    "price": "med",
+    "boot": "small"
+  },
+  {
+    "maint": "vhigh",
+    "doors": "3",
+    "persons": "more",
+    "safety": "low",
+    "class": "unacc",
+    "price": "low",
+    "boot": "med"
+  },
+  {
+    "maint": "high",
+    "doors": "3",
+    "persons": "more",
+    "safety": "high",
+    "class": "unacc",
+    "price": "vhigh",
+    "boot": "big"
+  },
+  {
+    "maint": "high",
+    "doors": "4",
+    "persons": "4",
+    "safety": "med",
+    "class": "unacc",
+    "price": "vhigh",
+    "boot": "big"
+  },
+  {
+    "maint": "med",
+    "doors": "2",
+    "persons": "4",
+    "safety": "med",
+    "class": "unacc",
+    "price": "vhigh",
+    "boot": "med"
+  },
+  {
+    "maint": "med",
+    "doors": "4",
+    "persons": "more",
+    "safety": "med",
+    "class": "unacc",
+    "price": "vhigh",
+    "boot": "small"
+  },
+  {
+    "maint": "med",
+    "doors": "4",
+    "persons": "2",
+    "safety": "high",
+    "class": "unacc",
+    "price": "high",
+    "boot": "small"
+  },
+  {
+    "maint": "low",
+    "doors": "5more",
+    "persons": "2",
+    "safety": "high",
+    "class": "unacc",
+    "price": "low",
+    "boot": "med"
+  },
+  {
+    "maint": "low",
+    "doors": "3",
+    "persons": "2",
+    "safety": "med",
+    "class": "unacc",
+    "price": "low",
+    "boot": "small"
+  },
+  {
+    "maint": "low",
+    "doors": "2",
+    "persons": "4",
+    "safety": "low",
+    "class": "unacc",
+    "price": "low",
+    "boot": "med"
+  },
+  {
+    "maint": "high",
+    "doors": "3",
+    "persons": "more",
+    "safety": "high",
+    "class": "acc",
+    "price": "high",
+    "boot": "med"
+  },
+  {
+    "maint": "vhigh",
+    "doors": "2",
+    "persons": "2",
+    "safety": "med",
+    "class": "unacc",
+    "price": "high",
+    "boot": "med"
+  },
+  {
+    "maint": "low",
+    "doors": "4",
+    "persons": "2",
+    "safety": "med",
+    "class": "unacc",
+    "price": "low",
+    "boot": "small"
+  },
+  {
+    "maint": "low",
+    "doors": "4",
+    "persons": "more",
+    "safety": "med",
+    "class": "good",
+    "price": "med",
+    "boot": "med"
+  },
+  {
+    "maint": "high",
+    "doors": "5more",
+    "persons": "more",
+    "safety": "med",
+    "class": "unacc",
+    "price": "vhigh",
+    "boot": "med"
+  },
+  {
+    "maint": "vhigh",
+    "doors": "4",
+    "persons": "2",
+    "safety": "low",
+    "class": "unacc",
+    "price": "vhigh",
+    "boot": "big"
+  },
+  {
+    "maint": "high",
+    "doors": "3",
+    "persons": "4",
+    "safety": "med",
+    "class": "unacc",
+    "price": "high",
+    "boot": "small"
+  },
+  {
+    "maint": "med",
+    "doors": "4",
+    "persons": "more",
+    "safety": "low",
+    "class": "unacc",
+    "price": "vhigh",
+    "boot": "small"
+  },
+  {
+    "maint": "high",
+    "doors": "3",
+    "persons": "more",
+    "safety": "med",
+    "class": "acc",
+    "price": "med",
+    "boot": "med"
+  },
+  {
+    "maint": "med",
+    "doors": "5more",
+    "persons": "2",
+    "safety": "high",
+    "class": "unacc",
+    "price": "high",
+    "boot": "small"
+  },
+  {
+    "maint": "vhigh",
+    "doors": "5more",
+    "persons": "2",
+    "safety": "low",
+    "class": "unacc",
+    "price": "vhigh",
+    "boot": "small"
+  },
+  {
+    "maint": "low",
+    "doors": "3",
+    "persons": "4",
+    "safety": "high",
+    "class": "acc",
+    "price": "vhigh",
+    "boot": "small"
+  },
+  {
+    "maint": "high",
+    "doors": "5more",
+    "persons": "4",
+    "safety": "high",
+    "class": "unacc",
+    "price": "vhigh",
+    "boot": "big"
+  },
+  {
+    "maint": "low",
+    "doors": "2",
+    "persons": "2",
+    "safety": "high",
+    "class": "unacc",
+    "price": "vhigh",
+    "boot": "small"
+  },
+  {
+    "maint": "vhigh",
+    "doors": "3",
+    "persons": "2",
+    "safety": "low",
+    "class": "unacc",
+    "price": "vhigh",
+    "boot": "med"
+  },
+  {
+    "maint": "vhigh",
+    "doors": "4",
+    "persons": "2",
+    "safety": "low",
+    "class": "unacc",
+    "price": "vhigh",
+    "boot": "med"
+  },
+  {
+    "maint": "med",
+    "doors": "5more",
+    "persons": "4",
+    "safety": "med",
+    "class": "acc",
+    "price": "low",
+    "boot": "small"
+  },
+  {
+    "maint": "high",
+    "doors": "5more",
+    "persons": "2",
+    "safety": "low",
+    "class": "unacc",
+    "price": "med",
+    "boot": "big"
+  },
+  {
+    "maint": "low",
+    "doors": "4",
+    "persons": "2",
+    "safety": "high",
+    "class": "unacc",
+    "price": "low",
+    "boot": "small"
+  },
+  {
+    "maint": "vhigh",
+    "doors": "5more",
+    "persons": "2",
+    "safety": "high",
+    "class": "unacc",
+    "price": "vhigh",
+    "boot": "med"
+  },
+  {
+    "maint": "med",
+    "doors": "3",
+    "persons": "more",
+    "safety": "low",
+    "class": "unacc",
+    "price": "low",
+    "boot": "med"
+  }
+]

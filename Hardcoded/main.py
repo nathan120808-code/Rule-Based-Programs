@@ -112,15 +112,15 @@ def classify(car):
 #input handler
 def clean(record):
     """strips down and tidies values so v-good still gets accepted"""
-    clean = {}
+    cleaned = {}
     for key, value in record.items():
         key = str(key).strip().lower()
         value = str(value).strip().lower()
 
         if key == "class" and value == "v-good":
             value= "vgood"
-        clean [key] = value
-    return clean
+        cleaned [key] = value
+    return cleaned
 
 def problems(car):
     """list any attrb missing or value outside the vocab"""
@@ -167,7 +167,15 @@ def evaluation(records):
                 layer_default[fact] += 1
     n = len(truths)
     if n == 0:
+        #developed with gemini for this block
+        #shows why every record was rejected(due to bug in development)
+        print(f"All {len(skipped)} record(s) were rejected. First few reasons:") #first prints how many records were skipped
+        for index, issues in skipped[:5]:
+            print(f"  record {index}: {'; '.join(issues)}")
+        if records: 
+            print(f"First record, as the program sees it: {records[0]}")
         sys.exit("No valid labelled records to score")
+    
 
     #only classes that actually happen as a true or predicted label are reported
     labels = [c for c in CLASSES if c in set(truths) | set(preds)]
@@ -250,7 +258,7 @@ def car_prompter():
 def main():
     """displays all the command options and their corresponding function, also runs them"""
     parser = argparse.ArgumentParser(description="Hard-Coded Rule Base for Car Evaluation Data")
-    parser.add_argument("--test", help = "runs local 20% test file on program(check if test_set.json is in local folder)")
+    parser.add_argument("--test",default="test_set.json", help = "runs local 20% test file on program(check if test_set.json is in local folder)")
     parser.add_argument("--out", help = "write out per-car prediction to this JSON file")    
     parser.add_argument("--interact", action="store_true", help="manual user input of car classes")
     parser.add_argument("--stats", action="store_true", help="print rule stats")
@@ -273,7 +281,7 @@ def main():
         return
 
     if not os.path.exists(args.test):
-        parser.error("give --test test_set.json, or use --stats or --interact")
+        parser.error("give --test test_set2.json, or use --stats or --interact")
     records = load_json(args.test)
     summary = evaluation(records)
     results(summary)
@@ -290,7 +298,7 @@ if __name__ == "__main__":
     main()
 
 #NOTE: input this exact command if your interpreter is running globally, it requires folder location
-#python Hardcoded\main.py --test Hardcoded\test_set.json
+#python Hardcoded\main.py --test Hardcoded\test_set2.json
 
     
 
