@@ -15,20 +15,21 @@ Commands to run program
 """
 import json
 import sys
+import os
 import argparse
 from collections import Counter
 
 """VOCAB GATHERED FROM DOCUMENTATION"""
 
-ATTRS = ["buying", "maint", "doors", "persons", "lug_boot", "safety"]
+ATTRS = ["price", "maint", "doors", "persons", "boot", "safety"]
 CLASSES = ["unacc", "acc", "good", "vgood"]
 
 VALID = {
-    "buying":   ["vhigh", "high", "med", "low"],
+    "price":   ["vhigh", "high", "med", "low"],
     "maint":    ["vhigh", "high", "med", "low"],
     "doors":    ["2", "3", "4", "5more"],
     "persons":  ["2", "4", "more"],
-    "lug_boot": ["small", "med", "big"],
+    "boot": ["small", "med", "big"],
     "safety":   ["low", "med", "high"],
 }
 
@@ -41,12 +42,12 @@ PRICE_RULES = [
     ({"price" : {"vhigh"}, "maint": {"vhigh"}}, "price_high"),
     ({"price": {"low","med"}, "maint": {"low","med"}}, "price_low")
 ]
-#default values
+#default values as a fallback
 PRICE_DEF = "price_med"
 
 #layer 1b, comfort rules covering capacity and boot
 COMFORT_RULES=[
-    ({"persons":{2}, "boot": {"small"}}, "comfort_low"),
+    ({"persons":{"2"}, "boot": {"small"}}, "comfort_low"),
     ({"persons":{"more"}, "boot": {"high"}}, "comfort_high")
 ]
 COMFORT_DEF = "comfort_med"
@@ -61,7 +62,7 @@ SAFETY_DEF = "safety_med"
 #layer 2, tech rules covering both comfort and safety
 TECH_RULES = [
     ({"safety": {"safety_low"}, "comfort": {"comfort_low"}}, "tech_low"),
-    ({"safety": {"safety_high"}, "comfort": {"comfort_med", "comfort_high"}}, "comfort_high")
+    ({"safety": {"safety_high"}, "comfort": {"comfort_med", "comfort_high"}}, "tech_high")
 ]
 TECH_DEF = "tech_med"
 
@@ -71,9 +72,9 @@ CLASS_RULES = [
     ({"price": {"price_high"}, "tech": {"tech_high"}},"acc"),
     ({"price": {"price_high"}},"unacc"),
     ({"price": {"price_low"},"tech": {"tech_high"}},"vgood"),
-    ({"price": {"price_medium"},"tech": {"tech_high"}},"good"),
-    ({"price": {"price_low"},"tech": {"tech_medium"}},"good"),
-    ({"price": {"price_medium"},"tech": {"tech_medium"}},"acc"),
+    ({"price": {"price_med"},"tech": {"tech_high"}},"good"),
+    ({"price": {"price_low"},"tech": {"tech_med"}},"good"),
+    ({"price": {"price_med"},"tech": {"tech_med"}},"acc"),
 ]
 CLASS_DEF = "acc"
 
@@ -81,7 +82,7 @@ CLASS_DEF = "acc"
 LAYERS = [
     ("price",        PRICE_RULES,   PRICE_DEF),
     ("comfort",      COMFORT_RULES, COMFORT_DEF),
-    ("safety_level", SAFETY_RULES,  SAFETY_DEF),
+    ("safety",       SAFETY_RULES,  SAFETY_DEF),
     ("tech",         TECH_RULES,    TECH_DEF),
     ("class",        CLASS_RULES,   CLASS_DEF),
 ]
@@ -101,7 +102,7 @@ def classify(car):
     trace= []
     defaults_used = 0
     for fact_name, rules, default in LAYERS: #for all rules form rulebase
-        value, rule_no = apply_rules(facts, rules, default)
+        value, rule_no = deploy_rule(facts, rules, default)
         facts[fact_name] = value
         trace.append((fact_name, value, rule_no))
         if rule_no is None:
@@ -182,6 +183,7 @@ def evaluation(records):
         f1 = 2 * precision * recall / (precision + recall) if precision + recall else 0.0
         report[label] = {"precision": precision, "recall": recall, "f1": f1, "support": tp + fn}
 
+    #returns all classes
     return {
         "n": n,
         "accuracy": sum(t == p for t, p in zip(truths, preds)) / n,
@@ -215,15 +217,15 @@ def results(summary):
     print(f"Macro-f1 : {summary['macro_f1']:.4f}")
     print(f"\n{'class':<8}{'precision':>10}{'recall':>9}{'f1':>8}{'support':>9}")
     for label in summary["labels"]:
-        row = summary["labels"]
+        row = summary["per_class"][label]
         print((f"{label:<8}{row['precision']:>10.3f}{row['recall']:>9.3f}"
               f"{row['f1']:>8.3f}{row['support']:>9}"))
     print(f"\nConfusion matrix (rows = true, columns = predicted)")
     print(f"{'':>8}" + "".join(f"{p:>8}" for p in summary['labels']))
     for t in summary["labels"]:
         print(f"{t:<8}" + "".join(f"{summary['confusion'][(t, p)]:>8}" for p in summary["labels"]))
-    for fact_name, _, in LAYERS:
-        count = summary["layer_default"][fact_name]
+    for fact_name, _, _ in LAYERS:
+        count = summary["layer_defaults"][fact_name]
         print(f"{fact_name:<13}{count:>5} ({count / summary['n']:.1%})")
     print(" Coverage metric = the 'class' row: cars no final-layer rule could classify \n" \
         " Defaults in the other layers are medium levels")
@@ -232,4 +234,63 @@ def results(summary):
           f"{stats['avg_conditions_per_rule']:.2f} conditions per rule on average")
 
 #command line
+def car_prompter():
+    """prompts the user for the 6 attributes that describe any car they like"""
+    car = {}
+    for attr in ATTRS: #for all attributes
+        while True:
+            value = input(f"{attr} {VALID[attr]}: ").strip().lower()
+            #if value exists in vocab
+            if value in VALID[attr]:
+                car[attr] = value
+                break
+            print(" Not a valid attribute value")
+    return car
+
+def main():
+    """displays all the command options and their corresponding function, also runs them"""
+    parser = argparse.ArgumentParser(description="Hard-Coded Rule Base for Car Evaluation Data")
+    parser.add_argument("--test", help = "runs local 20% test file on program(check if test_set.json is in local folder)")
+    parser.add_argument("--out", help = "write out per-car prediction to this JSON file")    
+    parser.add_argument("--interact", action="store_true", help="manual user input of car classes")
+    parser.add_argument("--stats", action="store_true", help="print rule stats")
+
+    args = parser.parse_args()
+    #the following blocks cover each command
+
+    #for stats command
+    if args.stats:
+        print(rule_stats())
+        return
+    #for interact command
+    if args.interact:
+        result = classify(car_prompter())
+        print("\nRules fired")
+        for fact, value, rule_no in result["trace"]:
+            source= f"rule {rule_no}" if rule_no else "default" #if rule_no is anythng else it falls back to default
+            print(f" {fact:<13} = {value:<16} ({source})") #prints fact and value
+        print(f"\nPredicted class - {result['class']}")
+        return
+
+    if not os.path.exists(args.test):
+        parser.error("give --test test_set.json, or use --stats or --interact")
+    records = load_json(args.test)
+    summary = evaluation(records)
+    results(summary)
+
+    if args.out:
+        #one row per scored car, in test_file.json order so it doesnt seem confusing to read for user
+        rows = [{'index': i, "true": t, "predicted": p}
+                for i, (t,p) in enumerate(zip(summary["truths"], summary['predictions']))]
+        with open(args.out, "w", encoding="utf-8") as handle:
+            json.dump(rows,handle, indent=2)
+        print(f"\nPredictions to be written to {args.out}")
+
+if __name__ == "__main__":
+    main()
+
+#NOTE: input this exact command if your interpreter is running globally, it requires folder location
+#python Hardcoded\main.py --test Hardcoded\test_set.json
+
+    
 
