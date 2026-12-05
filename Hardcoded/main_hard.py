@@ -298,7 +298,7 @@ if __name__ == "__main__":
     main()
 
 #NOTE: input this exact command if your interpreter is running globally, it requires folder location
-#python Hardcoded\main.py --test Hardcoded\test_set2.json
+#python Hardcoded\main_hard.py --test Hardcoded\test_set2.json
 
     
 
