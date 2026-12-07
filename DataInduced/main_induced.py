@@ -16,7 +16,7 @@ from collections import Counter
 #vocabulary
 #NOTE: this time I am adopting the doors attribute into this program.
 ATTRS = ["buying", "maint", "doors", "persons", "lug_boot", "safety"]   # the six inputs
-CLASSES = ["unacc", "acc", "good", "vgood"]                              # the four answers
+CLASSES = ["unacc", "acc", "good", "vgood"]                              # the four classes
 # Allowed words for each attribute (from the dataset documentation). The learner builds its
 # candidate conditions from these, and load_json() uses them to reject malformed records.
 VALID = {
@@ -77,6 +77,7 @@ def laplace(covered):
     """
     counts = Counter(car['class'] for car in covered)
     best_class = max(CLASSES, key=lambda c: (counts[c], -CLASSES.index(c)))
+    #laplace estimate formula
     return best_class, (counts[best_class] + 1) / (len(covered) + len(CLASSES))
 
 def rule_finder(examples, beam, max_conditions, min_coverage):
