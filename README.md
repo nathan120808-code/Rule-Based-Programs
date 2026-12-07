@@ -12,7 +12,7 @@ NOTE: Ensure main_hard, main_induced, test_set2, and train_2 are added as inputs
 DATASET : https://www.kaggle.com/datasets/elikplim/car-evaluation-data-set
 DATABASE : https://www.kaggle.com/datasets/delacrust/rb-programs/settings
 
-All key commands for local terminal in VSC 
+All key commands for local terminal in VSC (you can directly check all the commands nad they do with -h or view them directly in main() func for each program)
 
 TO RUN INDUCED:
 python DataInduced\main_induced.py --train DataInduced\train_2.json --test DataInduced\test_set_2.json
