@@ -113,7 +113,7 @@ def rule_finder(examples, beam, max_conditions, min_coverage):
         frontier = [conds for conds, _ in ranked[:beam]] #keeps only the most promising rule
 
         top = ranked[0]
-        if best is None or (top[1][0], top[1][1]) > (best[1][0], best[0][0]):
+        if best is None or (top[1][0], top[1][1]) > (best[1][0], best[1][1]):
             best = top
     return best
 
@@ -156,7 +156,7 @@ def score(truths, preds):
     """
     n = len(truths)
     labels = [c for c in CLASSES if c in set(truths) | set(preds)]
-    confusion = Counter{zip(truths, preds)}
+    confusion = Counter(zip(truths, preds))
     per_class = {}
     for label in labels:
         tp = confusion[(label, label)] #correctly labelled
@@ -169,14 +169,15 @@ def score(truths, preds):
 
         per_class[label] = {"precision": precision, "recall": recall, "f1": f1, "support": tp + fn}
 
-        return {
-            "n": n,
-            "labels": labels,
-            "confusion": confusion,
-            "per_class": per_class,
-            "accuracy":sum(t == p for t, p in zip(truths, preds)) / n,
-            "macro_f1": sum(v["f1"] for v in per_class.values()) / len(per_class)
-        }
+    #returns all the necessary values to be accessed by other functions - these are to be passed
+    return {
+        "n": n,
+        "labels": labels,
+        "confusion": confusion,
+        "per_class": per_class,
+        "accuracy":sum(t == p for t, p in zip(truths, preds)) / n,
+        "macro_f1": sum(v["f1"] for v in per_class.values()) / len(per_class)
+    }
 
 def rule_text(rule):
     """
@@ -187,40 +188,69 @@ def rule_text(rule):
     conds = ' AND '.join(f"{a} = {v}" for a, v in rule['conditions'])
     return f"IF {conds} THEN {rule['class']}"
 
+def report(summary,rules,default, defaults_used):
+    """
+    prints resuts for user
+    """
+
+    print(f"\nCars scored: {summary['n']}")
+    print(f"Accuracy : {summary['accuracy']:.4f}")
+    print(f"Macro-f1 : {summary['macro_f1']:.4f}")
+    print(f"\n{'class':<8}{'precision':>10}{'recall':>9}{'f1':>8}{'support':>9}")
+
+    for label in summary['labels']:
+        row = summary["per_class"][label]
+        print(f"{label:<8}{row['precision']:>10.3f}{row['recall']:>9.3f}"
+              f"{row['f1']:>8.3f}{row['support']:>9}")
+
+    print("\nConfusion matrix (rows = true, columns = predicted)")
+    print(f"{'':<8}" + "".join(f"{p:>8}" for p in summary["labels"]))
+    for t in summary["labels"]:
+        print(f"{t:<8}" + "".join(f"{summary['confusion'][(t, p)]:>8}" for p in summary["labels"]))
+    avg = sum(len(r["conditions"]) for r in rules) / len(rules) if rules else 0.0
+    print(f"\nRule base: {len(rules)} rules (plus a default of '{default}'), "
+          f"{avg:.2f} conditions per rule on average")
+    print(f"Coverage: {defaults_used} of {summary['n']} test cars "
+          f"({defaults_used / summary['n']:.1%}) fell to the default class")
+
+
+
 def print_fidelity(truths,induced_preds,compare_path):
     """
     measures how closely this program imitates hardcoded rules( takes true classes, induced predictions, and the path to the json file made by hard_coded rules)
 
-    NOTE: fiedlity measures agreement with hard-coded NOT accuracy
+    NOTE: fiedlity measures agreement with hard-coded NOT accuracy (utilising a criterion from Andrews et al (1955))
     """
 
     with open(compare_path, encoding="utf-8") as handle:
         other = json.load(handle)
+
+        #fidelity checks between hardcoded and data induced test set
         if len(other) != len(induced_preds):
             sys.exit(f"{compare_path} has {len(other)} rows but {len(induced_preds)} were scored; "
                      "both programs must use the same test_set.json")
 
-            if [row["true"] for row in other] != truths:
-                sys.exit(f"{compare_path} does not line with this set (true labels differ)"
-                         "run both programs on test_set.json")
+        if [row["true"] for row in other] != truths:
+            sys.exit(f"{compare_path} does not line with this set (true labels differ)"
+                        "run both programs on test_set.json")
 
-            hard = [row["predicted"] for row in other]
-            agree = sum(a == b for a,b in zip(induced_preds, hard))
-            print(f"\nfidelity to hard-coded program (agreement on test set)"
-                  f"{agree}/{len(hard)} = {agree / len(hard):.4f}")
+        hard = [row["predicted"] for row in other]
+        agree = sum(a == b for a,b in zip(induced_preds, hard))
+        print(f"\nfidelity to hard-coded program (agreement on test set)"
+            f"{agree}/{len(hard)} = {agree / len(hard):.4f}")
 
-            for label in CLASSES:
-                idx = [i for i, h in enumerate(hard) if h == label]
-                if idx:
-                    hit = sum(induced_preds[i] == label for i in idx)
-                    print(f" where hard-coded rules says {label:<6}: induced agrees {hit}/{len(idx)}")
+        for label in CLASSES:
+            idx = [i for i, h in enumerate(hard) if h == label]
+            if idx:
+                hit = sum(induced_preds[i] == label for i in idx)
+                print(f" where hard-coded rules says {label:<6}: induced agrees {hit}/{len(idx)}")
             
 #commands
 def main():
     """
     all necessary bits to run the entire program
 
-    commands: --beam, --maxconditions, --min-coverage, --min-score(learning settings)
+    commands: --beam, --max-conditions, --min-coverage, --min-score(learning settings)
 
     --out - saves each car's true and predicted class
     --rules-out - save the learned rules as json
@@ -241,7 +271,7 @@ def main():
 
     args = parser.parse_args()
 
-    train, test= load_json(args.train), load_json(args.text) #learning uses only the training set, the test set isnt used
+    train, test= load_json(args.train), load_json(args.test) #learning uses only the training set, the test set isnt used
     rules, default = learn_rules(train, args.beam, args.max_conditions, args.min_coverage, args.min_score)
 
     print(f"Learned {len(rules)} rules from {len(train)} training cars"
@@ -253,4 +283,33 @@ def main():
         print(f" ... {len(rules) - 25} more (use --rules-out to save all)")
     print(f" default: {default}")
 
-i
+    results = [classify(car,rules,default) for car in test]
+    truths = [car["class"] for car in test]
+    preds = [r["class"] for r in results]
+    defaults_used = sum(r["rule_no"] is None for r in results)
+
+    report(score(truths, preds), rules, default, defaults_used)
+    if args.compare:
+        print_fidelity(truths,preds,args.compare)
+
+    if args.out:
+        #one row per test car in test-file order, so it follows the format of test_set.json
+        rows = [{"index": i, "true": t, "predicted": p} for i, (t,p) in enumerate(zip(truths,preds))]
+        with open(args.out, "w", encoding="utf-8") as handle:
+            json.dump(rows, handle, indent=2)
+        print(f"\nPredictions are written to {args.out}")
+
+    if args.rules_out:
+        with open(args.rules_out, "w", encoding="utf-8") as handle:
+            json.dump({"rules": rules, "default": default}, handle, indent=2)
+        print(f"Rules written to {args.rules_out}")
+
+if __name__ == "__main__":
+    main()
+
+#USE THIS COMMAND TO RUN - run this first before running other commands
+# python DataInduced\main_induced.py --train DataInduced\train_2.json --test DataInduced\test_set_2.json - RUN ANY COMMAND AFTER THIS (along with file location)
+
+
+#TO COMPARE FIDELITY
+#python DataInduced\main_induced.py --train DataInduced\train_2.json --test DataInduced\test_set_2.json --compare hard_preds.json

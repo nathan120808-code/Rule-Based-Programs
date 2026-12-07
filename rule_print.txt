@@ -1,0 +1,768 @@
+ALL THE RULES USED IN DATA INDUCED PROGRAM
+
+{
+  "rules": [
+    {
+      "conditions": [
+        [
+          "persons",
+          "2"
+        ]
+      ],
+      "class": "unacc",
+      "laplace": 0.9937,
+      "covered_training": 470
+    },
+    {
+      "conditions": [
+        [
+          "safety",
+          "low"
+        ]
+      ],
+      "class": "unacc",
+      "laplace": 0.9899,
+      "covered_training": 294
+    },
+    {
+      "conditions": [
+        [
+          "buying",
+          "high"
+        ],
+        [
+          "maint",
+          "vhigh"
+        ]
+      ],
+      "class": "unacc",
+      "laplace": 0.9348,
+      "covered_training": 42
+    },
+    {
+      "conditions": [
+        [
+          "buying",
+          "vhigh"
+        ],
+        [
+          "maint",
+          "vhigh"
+        ]
+      ],
+      "class": "unacc",
+      "laplace": 0.9318,
+      "covered_training": 40
+    },
+    {
+      "conditions": [
+        [
+          "buying",
+          "high"
+        ],
+        [
+          "lug_boot",
+          "big"
+        ]
+      ],
+      "class": "acc",
+      "laplace": 0.9286,
+      "covered_training": 38
+    },
+    {
+      "conditions": [
+        [
+          "maint",
+          "vhigh"
+        ],
+        [
+          "safety",
+          "high"
+        ]
+      ],
+      "class": "acc",
+      "laplace": 0.907,
+      "covered_training": 39
+    },
+    {
+      "conditions": [
+        [
+          "buying",
+          "high"
+        ],
+        [
+          "lug_boot",
+          "med"
+        ],
+        [
+          "safety",
+          "high"
+        ]
+      ],
+      "class": "acc",
+      "laplace": 0.875,
+      "covered_training": 20
+    },
+    {
+      "conditions": [
+        [
+          "lug_boot",
+          "big"
+        ],
+        [
+          "maint",
+          "vhigh"
+        ]
+      ],
+      "class": "acc",
+      "laplace": 0.8333,
+      "covered_training": 14
+    },
+    {
+      "conditions": [
+        [
+          "buying",
+          "vhigh"
+        ],
+        [
+          "maint",
+          "med"
+        ],
+        [
+          "safety",
+          "high"
+        ]
+      ],
+      "class": "acc",
+      "laplace": 0.8462,
+      "covered_training": 22
+    },
+    {
+      "conditions": [
+        [
+          "buying",
+          "vhigh"
+        ],
+        [
+          "maint",
+          "high"
+        ]
+      ],
+      "class": "unacc",
+      "laplace": 0.925,
+      "covered_training": 36
+    },
+    {
+      "conditions": [
+        [
+          "buying",
+          "vhigh"
+        ],
+        [
+          "lug_boot",
+          "big"
+        ]
+      ],
+      "class": "acc",
+      "laplace": 0.8571,
+      "covered_training": 17
+    },
+    {
+      "conditions": [
+        [
+          "lug_boot",
+          "small"
+        ],
+        [
+          "maint",
+          "vhigh"
+        ]
+      ],
+      "class": "unacc",
+      "laplace": 0.8235,
+      "covered_training": 13
+    },
+    {
+      "conditions": [
+        [
+          "buying",
+          "med"
+        ],
+        [
+          "maint",
+          "high"
+        ],
+        [
+          "safety",
+          "high"
+        ]
+      ],
+      "class": "acc",
+      "laplace": 0.8182,
+      "covered_training": 18
+    },
+    {
+      "conditions": [
+        [
+          "buying",
+          "high"
+        ],
+        [
+          "lug_boot",
+          "small"
+        ],
+        [
+          "safety",
+          "med"
+        ]
+      ],
+      "class": "unacc",
+      "laplace": 0.8696,
+      "covered_training": 19
+    },
+    {
+      "conditions": [
+        [
+          "buying",
+          "high"
+        ],
+        [
+          "doors",
+          "5more"
+        ]
+      ],
+      "class": "acc",
+      "laplace": 0.7857,
+      "covered_training": 10
+    },
+    {
+      "conditions": [
+        [
+          "buying",
+          "low"
+        ],
+        [
+          "maint",
+          "high"
+        ],
+        [
+          "safety",
+          "med"
+        ]
+      ],
+      "class": "acc",
+      "laplace": 0.8696,
+      "covered_training": 19
+    },
+    {
+      "conditions": [
+        [
+          "buying",
+          "vhigh"
+        ],
+        [
+          "safety",
+          "high"
+        ]
+      ],
+      "class": "acc",
+      "laplace": 0.7778,
+      "covered_training": 14
+    },
+    {
+      "conditions": [
+        [
+          "buying",
+          "vhigh"
+        ],
+        [
+          "lug_boot",
+          "small"
+        ]
+      ],
+      "class": "unacc",
+      "laplace": 0.8235,
+      "covered_training": 13
+    },
+    {
+      "conditions": [
+        [
+          "lug_boot",
+          "small"
+        ],
+        [
+          "maint",
+          "low"
+        ],
+        [
+          "safety",
+          "med"
+        ]
+      ],
+      "class": "acc",
+      "laplace": 0.7368,
+      "covered_training": 15
+    },
+    {
+      "conditions": [
+        [
+          "buying",
+          "high"
+        ],
+        [
+          "doors",
+          "4"
+        ]
+      ],
+      "class": "acc",
+      "laplace": 0.7273,
+      "covered_training": 7
+    },
+    {
+      "conditions": [
+        [
+          "buying",
+          "high"
+        ],
+        [
+          "lug_boot",
+          "med"
+        ]
+      ],
+      "class": "unacc",
+      "laplace": 0.7143,
+      "covered_training": 10
+    },
+    {
+      "conditions": [
+        [
+          "buying",
+          "high"
+        ],
+        [
+          "doors",
+          "3"
+        ]
+      ],
+      "class": "acc",
+      "laplace": 0.7,
+      "covered_training": 6
+    },
+    {
+      "conditions": [
+        [
+          "lug_boot",
+          "big"
+        ],
+        [
+          "safety",
+          "high"
+        ]
+      ],
+      "class": "vgood",
+      "laplace": 0.9143,
+      "covered_training": 31
+    },
+    {
+      "conditions": [
+        [
+          "buying",
+          "low"
+        ],
+        [
+          "lug_boot",
+          "big"
+        ]
+      ],
+      "class": "good",
+      "laplace": 0.8421,
+      "covered_training": 15
+    },
+    {
+      "conditions": [
+        [
+          "buying",
+          "med"
+        ],
+        [
+          "maint",
+          "med"
+        ],
+        [
+          "safety",
+          "med"
+        ]
+      ],
+      "class": "acc",
+      "laplace": 0.8095,
+      "covered_training": 17
+    },
+    {
+      "conditions": [
+        [
+          "lug_boot",
+          "big"
+        ],
+        [
+          "maint",
+          "low"
+        ]
+      ],
+      "class": "good",
+      "laplace": 0.7273,
+      "covered_training": 7
+    },
+    {
+      "conditions": [
+        [
+          "buying",
+          "med"
+        ],
+        [
+          "doors",
+          "4"
+        ],
+        [
+          "safety",
+          "med"
+        ]
+      ],
+      "class": "acc",
+      "laplace": 0.7,
+      "covered_training": 6
+    },
+    {
+      "conditions": [
+        [
+          "doors",
+          "2"
+        ],
+        [
+          "maint",
+          "vhigh"
+        ]
+      ],
+      "class": "unacc",
+      "laplace": 0.625,
+      "covered_training": 4
+    },
+    {
+      "conditions": [
+        [
+          "maint",
+          "vhigh"
+        ],
+        [
+          "persons",
+          "more"
+        ]
+      ],
+      "class": "acc",
+      "laplace": 0.6667,
+      "covered_training": 5
+    },
+    {
+      "conditions": [
+        [
+          "buying",
+          "vhigh"
+        ]
+      ],
+      "class": "acc",
+      "laplace": 0.6,
+      "covered_training": 11
+    },
+    {
+      "conditions": [
+        [
+          "lug_boot",
+          "small"
+        ],
+        [
+          "maint",
+          "low"
+        ],
+        [
+          "persons",
+          "4"
+        ]
+      ],
+      "class": "good",
+      "laplace": 0.6667,
+      "covered_training": 8
+    },
+    {
+      "conditions": [
+        [
+          "lug_boot",
+          "small"
+        ],
+        [
+          "maint",
+          "high"
+        ],
+        [
+          "safety",
+          "med"
+        ]
+      ],
+      "class": "unacc",
+      "laplace": 0.6667,
+      "covered_training": 5
+    },
+    {
+      "conditions": [
+        [
+          "doors",
+          "2"
+        ],
+        [
+          "lug_boot",
+          "med"
+        ],
+        [
+          "safety",
+          "med"
+        ]
+      ],
+      "class": "acc",
+      "laplace": 0.6364,
+      "covered_training": 7
+    },
+    {
+      "conditions": [
+        [
+          "buying",
+          "med"
+        ],
+        [
+          "doors",
+          "5more"
+        ],
+        [
+          "maint",
+          "high"
+        ]
+      ],
+      "class": "acc",
+      "laplace": 0.625,
+      "covered_training": 4
+    },
+    {
+      "conditions": [
+        [
+          "doors",
+          "5more"
+        ],
+        [
+          "maint",
+          "low"
+        ],
+        [
+          "safety",
+          "med"
+        ]
+      ],
+      "class": "good",
+      "laplace": 0.625,
+      "covered_training": 4
+    },
+    {
+      "conditions": [
+        [
+          "doors",
+          "5more"
+        ],
+        [
+          "lug_boot",
+          "med"
+        ],
+        [
+          "safety",
+          "high"
+        ]
+      ],
+      "class": "vgood",
+      "laplace": 0.7857,
+      "covered_training": 10
+    },
+    {
+      "conditions": [
+        [
+          "buying",
+          "low"
+        ],
+        [
+          "lug_boot",
+          "small"
+        ],
+        [
+          "maint",
+          "high"
+        ]
+      ],
+      "class": "acc",
+      "laplace": 0.6,
+      "covered_training": 6
+    },
+    {
+      "conditions": [
+        [
+          "lug_boot",
+          "small"
+        ],
+        [
+          "safety",
+          "med"
+        ]
+      ],
+      "class": "acc",
+      "laplace": 0.6,
+      "covered_training": 6
+    },
+    {
+      "conditions": [
+        [
+          "buying",
+          "low"
+        ],
+        [
+          "lug_boot",
+          "small"
+        ]
+      ],
+      "class": "good",
+      "laplace": 0.6429,
+      "covered_training": 10
+    },
+    {
+      "conditions": [
+        [
+          "doors",
+          "4"
+        ],
+        [
+          "lug_boot",
+          "med"
+        ],
+        [
+          "safety",
+          "high"
+        ]
+      ],
+      "class": "vgood",
+      "laplace": 0.7273,
+      "covered_training": 7
+    },
+    {
+      "conditions": [
+        [
+          "maint",
+          "med"
+        ],
+        [
+          "persons",
+          "4"
+        ],
+        [
+          "safety",
+          "high"
+        ]
+      ],
+      "class": "acc",
+      "laplace": 0.625,
+      "covered_training": 4
+    },
+    {
+      "conditions": [
+        [
+          "buying",
+          "high"
+        ]
+      ],
+      "class": "unacc",
+      "laplace": 0.5714,
+      "covered_training": 3
+    },
+    {
+      "conditions": [
+        [
+          "doors",
+          "2"
+        ],
+        [
+          "lug_boot",
+          "med"
+        ],
+        [
+          "maint",
+          "low"
+        ]
+      ],
+      "class": "good",
+      "laplace": 0.5714,
+      "covered_training": 3
+    },
+    {
+      "conditions": [
+        [
+          "buying",
+          "low"
+        ],
+        [
+          "persons",
+          "4"
+        ]
+      ],
+      "class": "acc",
+      "laplace": 0.5,
+      "covered_training": 10
+    },
+    {
+      "conditions": [
+        [
+          "persons",
+          "more"
+        ],
+        [
+          "safety",
+          "med"
+        ]
+      ],
+      "class": "good",
+      "laplace": 0.6667,
+      "covered_training": 5
+    },
+    {
+      "conditions": [
+        [
+          "buying",
+          "low"
+        ],
+        [
+          "doors",
+          "3"
+        ]
+      ],
+      "class": "vgood",
+      "laplace": 0.5714,
+      "covered_training": 3
+    },
+    {
+      "conditions": [
+        [
+          "buying",
+          "med"
+        ],
+        [
+          "maint",
+          "med"
+        ]
+      ],
+      "class": "acc",
+      "laplace": 0.5556,
+      "covered_training": 5
+    }
+  ],
+  "default": "unacc"
+}

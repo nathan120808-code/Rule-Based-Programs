@@ -161,7 +161,7 @@ def evaluation(records):
             continue
         result = classify(record)
         truths.append(record['class'])
-        preds.append(record['class'])
+        preds.append(result['class'])
         for fact, _, rule_no in result["trace"]:
             if rule_no is None:
                 layer_default[fact] += 1
@@ -207,7 +207,7 @@ def evaluation(records):
 
 def rule_stats():
     """measures size of rule base (essential for comprehensibiltiy measures from the literature review)"""
-    rules = [conditions for _, layer_rules, _ in LAYERS for conditions, _ in layer_rules]
+    rules = [conditions for _, layer_rules, _ in LAYERS for conditions, _ in layer_rules] # _ is ap lace holder varaible
     return {
         "layers": len(LAYERS), #length of all rule layers
         "rules": len(rules), #length of each rules
@@ -298,6 +298,7 @@ if __name__ == "__main__":
     main()
 
 #NOTE: input this exact command if your interpreter is running globally, it requires folder location
+#USE THIS COMMAND IN ORDER TO RUN - you can replace --test with other commands as you wish
 #python Hardcoded\main_hard.py --test Hardcoded\test_set2.json
 
     
